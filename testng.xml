@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="DemoBlaze Test Suite">
+
+    <listeners>
+        <listener class-name="utilities.TestListener"/>
+    </listeners>
+
+    <test name="Full Regression Test">
+        <classes>
+            <class name="tests.CartTest"/>
+            <class name="tests.SignUpTest"/>
+            <class name="tests.LoginTest"/>
+            <class name="tests.ContactTest"/>
+            
+            <class name="tests.CheckoutTest"/>
+            <class name="tests.NavigationTest"/>
+            <class name="tests.ProductDetailTest"/>
+            
+            <class name="tests.CartManagementTest"/>
+            <class name="tests.HomeFeaturesTest"/>
+            <class name="tests.FooterTest"/>
+            <class name="tests.EndToEndTest"/>
+        </classes>
+    </test>
+</suite>

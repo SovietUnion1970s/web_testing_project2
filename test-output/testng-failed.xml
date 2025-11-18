@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [DemoBlaze Test Suite]">
+  <listeners>
+    <listener class-name="utilities.TestListener"/>
+  </listeners>
+  <test thread-count="5" name="Full Regression Test(failed)">
+    <classes>
+      <class name="tests.CartManagementTest">
+        <methods>
+          <include name="setup"/>
+          <include name="tearDown"/>
+          <include name="TC34_CheckEmptyCart"/>
+          <include name="TC33_AddMultipleItems"/>
+        </methods>
+      </class> <!-- tests.CartManagementTest -->
+      <class name="tests.ProductDetailTest">
+        <methods>
+          <include name="setup"/>
+          <include name="tearDown"/>
+          <include name="TC29_VerifyProductImage"/>
+          <include name="TC28_VerifyProductDescription"/>
+        </methods>
+      </class> <!-- tests.ProductDetailTest -->
+    </classes>
+  </test> <!-- Full Regression Test(failed) -->
+</suite> <!-- Failed suite [DemoBlaze Test Suite] -->
