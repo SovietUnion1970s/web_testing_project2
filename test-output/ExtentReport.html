@@ -35,7 +35,7 @@
 <a href="#"><span class="badge badge-primary">Kết Quả Kiểm Thử DemoBlaze</span></a>
 </li>
 <li class="m-r-10">
-<a href="#"><span class="badge badge-primary">Nov 18, 2025 06:45:08 PM</span></a>
+<a href="#"><span class="badge badge-primary">Dec 6, 2025 11:52:52 PM</span></a>
 </li>
 </ul>
 </div>
@@ -80,25 +80,25 @@
 </ul>
 </div>    <div class="test-list-wrapper scrollable">
       <ul class="test-list-item">
-        <li class="test-item"  status="pass" test-id="1"
+        <li class="test-item"  status="fail" test-id="1"
           author=""
           tag=""
           device="">
           <div class="test-detail">
-            <p class="name">TC-01: Kiểm tra Thêm vào giỏ hàng thành công</p>
+            <p class="name">TC01: Đăng nhập thành công trên AutomationExercise</p>
             <p class="text-sm">
-              <span>6:45:09 PM</span> / <span>00:00:06:782</span>
-              <span class="badge pass-bg log float-right">Pass</span>
+              <span>11:52:59 PM</span> / <span>00:00:12:449</span>
+              <span class="badge fail-bg log float-right">Fail</span>
             </p>
           </div>
           <div class="test-contents d-none">
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-pass">TC-01: Kiểm tra Thêm vào giỏ hàng thành công</h5>
-<span class='badge badge-success'>11.18.2025 6:45:09 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:45:16 PM</span>
-<span class='badge badge-default'>00:00:06:782</span>
+<h5 class="test-status text-fail">TC01: Đăng nhập thành công trên AutomationExercise</h5>
+<span class='badge badge-success'>12.06.2025 11:52:59 PM</span>
+<span class='badge badge-danger'>12.06.2025 11:53:12 PM</span>
+<span class='badge badge-default'>00:00:12:449</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -110,10 +110,49 @@
   <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
   <tbody>
       <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:45:16 PM</td>
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>11:53:12 PM</td>
         <td>
-          Test Passed
+          Test Failed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>11:53:12 PM</td>
+        <td>
+          <textarea readonly class="code-block">java.lang.AssertionError: Đăng nhập thất bại! expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at tests.LoginTest.TC01_LoginSuccess(LoginTest.java:22)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:819)
+	at org.testng.TestRunner.run(TestRunner.java:619)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+	at org.testng.TestNG.runSuites(TestNG.java:1134)
+	at org.testng.TestNG.run(TestNG.java:1101)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</textarea>
+          
         </td>
       </tr>
   </tbody>
@@ -126,9 +165,9 @@
           tag=""
           device="">
           <div class="test-detail">
-            <p class="name">TC-02: Kiểm tra sản phẩm có trong giỏ hàng</p>
+            <p class="name">TC02: Đăng ký tài khoản mới và Đăng nhập lại</p>
             <p class="text-sm">
-              <span>6:45:17 PM</span> / <span>00:00:07:753</span>
+              <span>11:53:17 PM</span> / <span>00:00:16:594</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -136,10 +175,10 @@
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-pass">TC-02: Kiểm tra sản phẩm có trong giỏ hàng</h5>
-<span class='badge badge-success'>11.18.2025 6:45:17 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:45:25 PM</span>
-<span class='badge badge-default'>00:00:07:753</span>
+<h5 class="test-status text-pass">TC02: Đăng ký tài khoản mới và Đăng nhập lại</h5>
+<span class='badge badge-success'>12.06.2025 11:53:17 PM</span>
+<span class='badge badge-danger'>12.06.2025 11:53:34 PM</span>
+<span class='badge badge-default'>00:00:16:594</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=2</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -152,7 +191,7 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:45:25 PM</td>
+        <td>11:53:34 PM</td>
         <td>
           Test Passed
         </td>
@@ -167,9 +206,9 @@
           tag=""
           device="">
           <div class="test-detail">
-            <p class="name">TC-03: Kiểm tra Đăng ký thành công</p>
+            <p class="name">TC03: Login thất bại - Sai Email</p>
             <p class="text-sm">
-              <span>6:45:25 PM</span> / <span>00:00:04:606</span>
+              <span>11:53:40 PM</span> / <span>00:00:14:008</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -177,10 +216,10 @@
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-pass">TC-03: Kiểm tra Đăng ký thành công</h5>
-<span class='badge badge-success'>11.18.2025 6:45:25 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:45:30 PM</span>
-<span class='badge badge-default'>00:00:04:606</span>
+<h5 class="test-status text-pass">TC03: Login thất bại - Sai Email</h5>
+<span class='badge badge-success'>12.06.2025 11:53:40 PM</span>
+<span class='badge badge-danger'>12.06.2025 11:53:54 PM</span>
+<span class='badge badge-default'>00:00:14:008</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=3</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -193,7 +232,7 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:45:30 PM</td>
+        <td>11:53:54 PM</td>
         <td>
           Test Passed
         </td>
@@ -208,9 +247,9 @@
           tag=""
           device="">
           <div class="test-detail">
-            <p class="name">TC-04: Kiểm tra Đăng ký thất bại (Bỏ trống Mật khẩu)</p>
+            <p class="name">TC04: Login thất bại - Sai Password</p>
             <p class="text-sm">
-              <span>6:45:31 PM</span> / <span>00:00:03:122</span>
+              <span>11:54:00 PM</span> / <span>00:00:12:814</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -218,10 +257,10 @@
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-pass">TC-04: Kiểm tra Đăng ký thất bại (Bỏ trống Mật khẩu)</h5>
-<span class='badge badge-success'>11.18.2025 6:45:31 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:45:34 PM</span>
-<span class='badge badge-default'>00:00:03:122</span>
+<h5 class="test-status text-pass">TC04: Login thất bại - Sai Password</h5>
+<span class='badge badge-success'>12.06.2025 11:54:00 PM</span>
+<span class='badge badge-danger'>12.06.2025 11:54:12 PM</span>
+<span class='badge badge-default'>00:00:12:814</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=4</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -234,7 +273,7 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:45:34 PM</td>
+        <td>11:54:12 PM</td>
         <td>
           Test Passed
         </td>
@@ -244,25 +283,25 @@
 </div>
           </div>
         </li>
-        <li class="test-item"  status="pass" test-id="5"
+        <li class="test-item"  status="fail" test-id="5"
           author=""
           tag=""
           device="">
           <div class="test-detail">
-            <p class="name">TC-05: Kiểm tra Đăng ký thất bại (Bỏ trống Tên đăng nhập)</p>
+            <p class="name">TC05: Đăng ký thất bại - Email đã tồn tại</p>
             <p class="text-sm">
-              <span>6:45:35 PM</span> / <span>00:00:03:375</span>
-              <span class="badge pass-bg log float-right">Pass</span>
+              <span>11:54:18 PM</span> / <span>00:00:03:189</span>
+              <span class="badge fail-bg log float-right">Fail</span>
             </p>
           </div>
           <div class="test-contents d-none">
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-pass">TC-05: Kiểm tra Đăng ký thất bại (Bỏ trống Tên đăng nhập)</h5>
-<span class='badge badge-success'>11.18.2025 6:45:35 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:45:38 PM</span>
-<span class='badge badge-default'>00:00:03:375</span>
+<h5 class="test-status text-fail">TC05: Đăng ký thất bại - Email đã tồn tại</h5>
+<span class='badge badge-success'>12.06.2025 11:54:18 PM</span>
+<span class='badge badge-danger'>12.06.2025 11:54:22 PM</span>
+<span class='badge badge-default'>00:00:03:189</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=5</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -274,10 +313,49 @@
   <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
   <tbody>
       <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:45:38 PM</td>
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>11:54:22 PM</td>
         <td>
-          Test Passed
+          Test Failed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>11:54:22 PM</td>
+        <td>
+          <textarea readonly class="code-block">java.lang.AssertionError: Lẽ ra không được chuyển trang! expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at tests.AuthTest.TC05_RegisterFail_ExistingEmail(AuthTest.java:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:819)
+	at org.testng.TestRunner.run(TestRunner.java:619)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+	at org.testng.TestNG.runSuites(TestNG.java:1134)
+	at org.testng.TestNG.run(TestNG.java:1101)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</textarea>
+          
         </td>
       </tr>
   </tbody>
@@ -290,9 +368,9 @@
           tag=""
           device="">
           <div class="test-detail">
-            <p class="name">TC-06: Kiểm tra Đăng ký BVA - Username cực dài (50 ký tự)</p>
+            <p class="name">TC06: Login với Email để trống</p>
             <p class="text-sm">
-              <span>6:45:39 PM</span> / <span>00:00:04:210</span>
+              <span>11:54:27 PM</span> / <span>00:00:11:754</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -300,10 +378,10 @@
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-pass">TC-06: Kiểm tra Đăng ký BVA - Username cực dài (50 ký tự)</h5>
-<span class='badge badge-success'>11.18.2025 6:45:39 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:45:43 PM</span>
-<span class='badge badge-default'>00:00:04:210</span>
+<h5 class="test-status text-pass">TC06: Login với Email để trống</h5>
+<span class='badge badge-success'>12.06.2025 11:54:27 PM</span>
+<span class='badge badge-danger'>12.06.2025 11:54:39 PM</span>
+<span class='badge badge-default'>00:00:11:754</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=6</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -316,7 +394,7 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:45:43 PM</td>
+        <td>11:54:39 PM</td>
         <td>
           Test Passed
         </td>
@@ -331,9 +409,9 @@
           tag=""
           device="">
           <div class="test-detail">
-            <p class="name">TC-07: Kiểm tra Đăng ký BVA - Username chứa ký tự đặc biệt</p>
+            <p class="name">TC07: Login với Password để trống</p>
             <p class="text-sm">
-              <span>6:45:44 PM</span> / <span>00:00:04:748</span>
+              <span>11:54:46 PM</span> / <span>00:00:12:802</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -341,10 +419,10 @@
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-pass">TC-07: Kiểm tra Đăng ký BVA - Username chứa ký tự đặc biệt</h5>
-<span class='badge badge-success'>11.18.2025 6:45:44 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:45:49 PM</span>
-<span class='badge badge-default'>00:00:04:748</span>
+<h5 class="test-status text-pass">TC07: Login với Password để trống</h5>
+<span class='badge badge-success'>12.06.2025 11:54:46 PM</span>
+<span class='badge badge-danger'>12.06.2025 11:54:59 PM</span>
+<span class='badge badge-default'>00:00:12:802</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=7</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -357,7 +435,7 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:45:49 PM</td>
+        <td>11:54:59 PM</td>
         <td>
           Test Passed
         </td>
@@ -372,9 +450,9 @@
           tag=""
           device="">
           <div class="test-detail">
-            <p class="name">TC-08: Đăng nhập thành công</p>
+            <p class="name">TC08: Gửi liên hệ (Contact Us)</p>
             <p class="text-sm">
-              <span>6:45:50 PM</span> / <span>00:00:05:340</span>
+              <span>11:55:07 PM</span> / <span>00:00:04:692</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -382,10 +460,10 @@
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-pass">TC-08: Đăng nhập thành công</h5>
-<span class='badge badge-success'>11.18.2025 6:45:50 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:45:55 PM</span>
-<span class='badge badge-default'>00:00:05:340</span>
+<h5 class="test-status text-pass">TC08: Gửi liên hệ (Contact Us)</h5>
+<span class='badge badge-success'>12.06.2025 11:55:07 PM</span>
+<span class='badge badge-danger'>12.06.2025 11:55:12 PM</span>
+<span class='badge badge-default'>00:00:04:692</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=8</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -398,7 +476,7 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:45:55 PM</td>
+        <td>11:55:12 PM</td>
         <td>
           Test Passed
         </td>
@@ -413,9 +491,9 @@
           tag=""
           device="">
           <div class="test-detail">
-            <p class="name">TC-09: Đăng nhập thất bại - Sai mật khẩu</p>
+            <p class="name">TC09: Đăng ký nhận tin (Subscription) tại Homepage</p>
             <p class="text-sm">
-              <span>6:45:57 PM</span> / <span>00:00:04:641</span>
+              <span>11:55:18 PM</span> / <span>00:00:00:243</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -423,10 +501,10 @@
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-pass">TC-09: Đăng nhập thất bại - Sai mật khẩu</h5>
-<span class='badge badge-success'>11.18.2025 6:45:57 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:46:01 PM</span>
-<span class='badge badge-default'>00:00:04:641</span>
+<h5 class="test-status text-pass">TC09: Đăng ký nhận tin (Subscription) tại Homepage</h5>
+<span class='badge badge-success'>12.06.2025 11:55:18 PM</span>
+<span class='badge badge-danger'>12.06.2025 11:55:18 PM</span>
+<span class='badge badge-default'>00:00:00:243</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=9</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -439,7 +517,7 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:46:01 PM</td>
+        <td>11:55:18 PM</td>
         <td>
           Test Passed
         </td>
@@ -454,9 +532,9 @@
           tag=""
           device="">
           <div class="test-detail">
-            <p class="name">TC-10: Đăng nhập thất bại - Tài khoản không tồn tại</p>
+            <p class="name">TC10: Đăng ký nhận tin (Subscription) tại Cart Page</p>
             <p class="text-sm">
-              <span>6:46:02 PM</span> / <span>00:00:04:722</span>
+              <span>11:55:29 PM</span> / <span>00:00:01:287</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -464,10 +542,10 @@
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-pass">TC-10: Đăng nhập thất bại - Tài khoản không tồn tại</h5>
-<span class='badge badge-success'>11.18.2025 6:46:02 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:46:07 PM</span>
-<span class='badge badge-default'>00:00:04:722</span>
+<h5 class="test-status text-pass">TC10: Đăng ký nhận tin (Subscription) tại Cart Page</h5>
+<span class='badge badge-success'>12.06.2025 11:55:29 PM</span>
+<span class='badge badge-danger'>12.06.2025 11:55:30 PM</span>
+<span class='badge badge-default'>00:00:01:287</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=10</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -480,7 +558,7 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:46:07 PM</td>
+        <td>11:55:30 PM</td>
         <td>
           Test Passed
         </td>
@@ -495,9 +573,9 @@
           tag=""
           device="">
           <div class="test-detail">
-            <p class="name">TC-11: Đăng nhập thất bại - Để trống Username (ECP)</p>
+            <p class="name">TC11: Kiểm tra trang Test Cases</p>
             <p class="text-sm">
-              <span>6:46:08 PM</span> / <span>00:00:03:254</span>
+              <span>11:55:36 PM</span> / <span>00:00:01:135</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -505,10 +583,10 @@
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-pass">TC-11: Đăng nhập thất bại - Để trống Username (ECP)</h5>
-<span class='badge badge-success'>11.18.2025 6:46:08 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:46:12 PM</span>
-<span class='badge badge-default'>00:00:03:254</span>
+<h5 class="test-status text-pass">TC11: Kiểm tra trang Test Cases</h5>
+<span class='badge badge-success'>12.06.2025 11:55:36 PM</span>
+<span class='badge badge-danger'>12.06.2025 11:55:37 PM</span>
+<span class='badge badge-default'>00:00:01:135</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=11</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -521,7 +599,7 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:46:12 PM</td>
+        <td>11:55:37 PM</td>
         <td>
           Test Passed
         </td>
@@ -536,9 +614,9 @@
           tag=""
           device="">
           <div class="test-detail">
-            <p class="name">TC-12: Đăng nhập thất bại - Để trống Password (ECP)</p>
+            <p class="name">TC12: Kiểm tra Logo trang web</p>
             <p class="text-sm">
-              <span>6:46:13 PM</span> / <span>00:00:03:460</span>
+              <span>11:55:48 PM</span> / <span>00:00:00:052</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -546,10 +624,10 @@
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-pass">TC-12: Đăng nhập thất bại - Để trống Password (ECP)</h5>
-<span class='badge badge-success'>11.18.2025 6:46:13 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:46:16 PM</span>
-<span class='badge badge-default'>00:00:03:460</span>
+<h5 class="test-status text-pass">TC12: Kiểm tra Logo trang web</h5>
+<span class='badge badge-success'>12.06.2025 11:55:48 PM</span>
+<span class='badge badge-danger'>12.06.2025 11:55:48 PM</span>
+<span class='badge badge-default'>00:00:00:052</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=12</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -562,1723 +640,7 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:46:16 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="13"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-13: Gửi liên hệ thành công (Full info)</p>
-            <p class="text-sm">
-              <span>6:46:18 PM</span> / <span>00:00:04:171</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-13: Gửi liên hệ thành công (Full info)</h5>
-<span class='badge badge-success'>11.18.2025 6:46:18 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:46:22 PM</span>
-<span class='badge badge-default'>00:00:04:171</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=13</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:46:22 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="14"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-14: Gửi liên hệ thành công (Chỉ có Email)</p>
-            <p class="text-sm">
-              <span>6:46:23 PM</span> / <span>00:00:03:562</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-14: Gửi liên hệ thành công (Chỉ có Email)</h5>
-<span class='badge badge-success'>11.18.2025 6:46:23 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:46:27 PM</span>
-<span class='badge badge-default'>00:00:03:562</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=14</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:46:27 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="15"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-15: Gửi liên hệ (ECP) - Email không đúng định dạng</p>
-            <p class="text-sm">
-              <span>6:46:28 PM</span> / <span>00:00:04:291</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-15: Gửi liên hệ (ECP) - Email không đúng định dạng</h5>
-<span class='badge badge-success'>11.18.2025 6:46:28 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:46:32 PM</span>
-<span class='badge badge-default'>00:00:04:291</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=15</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:46:32 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="16"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-16: Gửi liên hệ (BVA) - Tin nhắn cực dài</p>
-            <p class="text-sm">
-              <span>6:46:33 PM</span> / <span>00:00:04:116</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-16: Gửi liên hệ (BVA) - Tin nhắn cực dài</h5>
-<span class='badge badge-success'>11.18.2025 6:46:33 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:46:37 PM</span>
-<span class='badge badge-default'>00:00:04:116</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=16</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:46:37 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="17"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-17: Thanh toán thành công (Happy Path)</p>
-            <p class="text-sm">
-              <span>6:46:39 PM</span> / <span>00:00:18:021</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-17: Thanh toán thành công (Happy Path)</h5>
-<span class='badge badge-success'>11.18.2025 6:46:39 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:46:57 PM</span>
-<span class='badge badge-default'>00:00:18:021</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=17</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:46:57 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="18"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-18: Thanh toán thất bại - Bỏ trống Tên (Check Alert)</p>
-            <p class="text-sm">
-              <span>6:46:58 PM</span> / <span>00:00:07:972</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-18: Thanh toán thất bại - Bỏ trống Tên (Check Alert)</h5>
-<span class='badge badge-success'>11.18.2025 6:46:58 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:47:06 PM</span>
-<span class='badge badge-default'>00:00:07:972</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=18</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:47:06 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="19"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-19: Thanh toán thất bại - Bỏ trống Thẻ tín dụng (Check Alert)</p>
-            <p class="text-sm">
-              <span>6:47:07 PM</span> / <span>00:00:08:076</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-19: Thanh toán thất bại - Bỏ trống Thẻ tín dụng (Check Alert)</h5>
-<span class='badge badge-success'>11.18.2025 6:47:07 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:47:15 PM</span>
-<span class='badge badge-default'>00:00:08:076</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=19</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:47:15 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="20"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-20: Mua 2 sản phẩm cùng lúc</p>
-            <p class="text-sm">
-              <span>6:47:16 PM</span> / <span>00:00:10:095</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-20: Mua 2 sản phẩm cùng lúc</h5>
-<span class='badge badge-success'>11.18.2025 6:47:16 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:47:26 PM</span>
-<span class='badge badge-default'>00:00:10:095</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=20</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:47:26 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="21"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-21: Kiểm tra lọc danh mục Phones</p>
-            <p class="text-sm">
-              <span>6:47:28 PM</span> / <span>00:00:05:569</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-21: Kiểm tra lọc danh mục Phones</h5>
-<span class='badge badge-success'>11.18.2025 6:47:28 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:47:33 PM</span>
-<span class='badge badge-default'>00:00:05:569</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=21</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:47:33 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="22"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-22: Kiểm tra lọc danh mục Laptops</p>
-            <p class="text-sm">
-              <span>6:47:34 PM</span> / <span>00:00:05:230</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-22: Kiểm tra lọc danh mục Laptops</h5>
-<span class='badge badge-success'>11.18.2025 6:47:34 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:47:40 PM</span>
-<span class='badge badge-default'>00:00:05:230</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=22</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:47:40 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="23"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-23: Kiểm tra lọc danh mục Monitors</p>
-            <p class="text-sm">
-              <span>6:47:41 PM</span> / <span>00:00:05:608</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-23: Kiểm tra lọc danh mục Monitors</h5>
-<span class='badge badge-success'>11.18.2025 6:47:41 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:47:46 PM</span>
-<span class='badge badge-default'>00:00:05:608</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=23</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:47:46 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="24"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-24: Kiểm tra mở/đóng About Us</p>
-            <p class="text-sm">
-              <span>6:47:48 PM</span> / <span>00:00:03:556</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-24: Kiểm tra mở/đóng About Us</h5>
-<span class='badge badge-success'>11.18.2025 6:47:48 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:47:51 PM</span>
-<span class='badge badge-default'>00:00:03:556</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=24</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:47:51 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="25"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-25: Kiểm tra chức năng Đăng xuất (Logout)</p>
-            <p class="text-sm">
-              <span>6:47:52 PM</span> / <span>00:00:05:986</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-25: Kiểm tra chức năng Đăng xuất (Logout)</h5>
-<span class='badge badge-success'>11.18.2025 6:47:52 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:47:58 PM</span>
-<span class='badge badge-default'>00:00:05:986</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=25</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:47:58 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="26"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-26: Kiểm tra Tên sản phẩm hiển thị đúng</p>
-            <p class="text-sm">
-              <span>6:48:00 PM</span> / <span>00:00:04:665</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-26: Kiểm tra Tên sản phẩm hiển thị đúng</h5>
-<span class='badge badge-success'>11.18.2025 6:48:00 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:48:04 PM</span>
-<span class='badge badge-default'>00:00:04:665</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=26</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:48:04 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="27"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-27: Kiểm tra Giá sản phẩm hiển thị đúng</p>
-            <p class="text-sm">
-              <span>6:48:06 PM</span> / <span>00:00:05:610</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-27: Kiểm tra Giá sản phẩm hiển thị đúng</h5>
-<span class='badge badge-success'>11.18.2025 6:48:06 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:48:11 PM</span>
-<span class='badge badge-default'>00:00:05:610</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=27</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:48:11 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="fail" test-id="28"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-28: Kiểm tra Mô tả sản phẩm có hiển thị</p>
-            <p class="text-sm">
-              <span>6:48:12 PM</span> / <span>00:00:03:918</span>
-              <span class="badge fail-bg log float-right">Fail</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-fail">TC-28: Kiểm tra Mô tả sản phẩm có hiển thị</h5>
-<span class='badge badge-success'>11.18.2025 6:48:12 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:48:16 PM</span>
-<span class='badge badge-default'>00:00:03:918</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=28</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log fail-bg">Fail</span></td>
-        <td>6:48:16 PM</td>
-        <td>
-          Test Failed
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log fail-bg">Fail</span></td>
-        <td>6:48:16 PM</td>
-        <td>
-          <textarea readonly class="code-block">java.lang.AssertionError: Mô tả sản phẩm bị ẩn! expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at tests.ProductDetailTest.TC28_VerifyProductDescription(ProductDetailTest.java:42)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-	at org.testng.TestRunner.privateRun(TestRunner.java:819)
-	at org.testng.TestRunner.run(TestRunner.java:619)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-	at org.testng.TestNG.runSuites(TestNG.java:1134)
-	at org.testng.TestNG.run(TestNG.java:1101)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</textarea>
-          
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="fail" test-id="29"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-29: Kiểm tra Hình ảnh sản phẩm có hiển thị</p>
-            <p class="text-sm">
-              <span>6:48:18 PM</span> / <span>00:00:03:416</span>
-              <span class="badge fail-bg log float-right">Fail</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-fail">TC-29: Kiểm tra Hình ảnh sản phẩm có hiển thị</h5>
-<span class='badge badge-success'>11.18.2025 6:48:18 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:48:21 PM</span>
-<span class='badge badge-default'>00:00:03:416</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=29</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log fail-bg">Fail</span></td>
-        <td>6:48:21 PM</td>
-        <td>
-          Test Failed
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log fail-bg">Fail</span></td>
-        <td>6:48:21 PM</td>
-        <td>
-          <textarea readonly class="code-block">java.lang.AssertionError: Ảnh sản phẩm bị lỗi! expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at tests.ProductDetailTest.TC29_VerifyProductImage(ProductDetailTest.java:52)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-	at org.testng.TestRunner.privateRun(TestRunner.java:819)
-	at org.testng.TestRunner.run(TestRunner.java:619)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-	at org.testng.TestNG.runSuites(TestNG.java:1134)
-	at org.testng.TestNG.run(TestNG.java:1101)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</textarea>
-          
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="30"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-30: Kiểm tra sự tồn tại của nút Add to cart</p>
-            <p class="text-sm">
-              <span>6:48:22 PM</span> / <span>00:00:05:961</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-30: Kiểm tra sự tồn tại của nút Add to cart</h5>
-<span class='badge badge-success'>11.18.2025 6:48:22 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:48:28 PM</span>
-<span class='badge badge-default'>00:00:05:961</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=30</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:48:28 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="31"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-31: Xóa sản phẩm khỏi giỏ hàng</p>
-            <p class="text-sm">
-              <span>6:48:30 PM</span> / <span>00:00:21:041</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-31: Xóa sản phẩm khỏi giỏ hàng</h5>
-<span class='badge badge-success'>11.18.2025 6:48:30 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:48:51 PM</span>
-<span class='badge badge-default'>00:00:21:041</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=31</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:48:51 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="32"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-32: Kiểm tra Tổng tiền (Total Price) hiển thị</p>
-            <p class="text-sm">
-              <span>6:48:52 PM</span> / <span>00:00:08:095</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-32: Kiểm tra Tổng tiền (Total Price) hiển thị</h5>
-<span class='badge badge-success'>11.18.2025 6:48:52 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:49:00 PM</span>
-<span class='badge badge-default'>00:00:08:095</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=32</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:49:00 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="fail" test-id="33"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-33: Thêm nhiều sản phẩm vào giỏ</p>
-            <p class="text-sm">
-              <span>6:49:02 PM</span> / <span>00:00:19:153</span>
-              <span class="badge fail-bg log float-right">Fail</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-fail">TC-33: Thêm nhiều sản phẩm vào giỏ</h5>
-<span class='badge badge-success'>11.18.2025 6:49:02 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:49:21 PM</span>
-<span class='badge badge-default'>00:00:19:153</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=33</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log fail-bg">Fail</span></td>
-        <td>6:49:21 PM</td>
-        <td>
-          Test Failed
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log fail-bg">Fail</span></td>
-        <td>6:49:21 PM</td>
-        <td>
-          <textarea readonly class="code-block">java.lang.AssertionError: expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at org.testng.Assert.assertTrue(Assert.java:67)
-	at tests.CartManagementTest.TC33_AddMultipleItems(CartManagementTest.java:63)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-	at org.testng.TestRunner.privateRun(TestRunner.java:819)
-	at org.testng.TestRunner.run(TestRunner.java:619)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-	at org.testng.TestNG.runSuites(TestNG.java:1134)
-	at org.testng.TestNG.run(TestNG.java:1101)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</textarea>
-          
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="fail" test-id="34"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-34: Kiểm tra giỏ hàng trống khi chưa mua gì</p>
-            <p class="text-sm">
-              <span>6:49:22 PM</span> / <span>00:00:04:498</span>
-              <span class="badge fail-bg log float-right">Fail</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-fail">TC-34: Kiểm tra giỏ hàng trống khi chưa mua gì</h5>
-<span class='badge badge-success'>11.18.2025 6:49:22 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:49:26 PM</span>
-<span class='badge badge-default'>00:00:04:498</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=34</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log fail-bg">Fail</span></td>
-        <td>6:49:26 PM</td>
-        <td>
-          Test Failed
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log fail-bg">Fail</span></td>
-        <td>6:49:26 PM</td>
-        <td>
-          <textarea readonly class="code-block">java.lang.AssertionError: expected [false] but found [true]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertFalse(Assert.java:79)
-	at org.testng.Assert.assertFalse(Assert.java:89)
-	at tests.CartManagementTest.TC34_CheckEmptyCart(CartManagementTest.java:72)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-	at org.testng.TestRunner.privateRun(TestRunner.java:819)
-	at org.testng.TestRunner.run(TestRunner.java:619)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-	at org.testng.TestNG.runSuites(TestNG.java:1134)
-	at org.testng.TestNG.run(TestNG.java:1101)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</textarea>
-          
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="35"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-35: Kiểm tra nút Place Order hiển thị</p>
-            <p class="text-sm">
-              <span>6:49:28 PM</span> / <span>00:00:03:102</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-35: Kiểm tra nút Place Order hiển thị</h5>
-<span class='badge badge-success'>11.18.2025 6:49:28 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:49:31 PM</span>
-<span class='badge badge-default'>00:00:03:102</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=35</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:49:31 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="36"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-36: Kiểm tra nút Next (Phân trang)</p>
-            <p class="text-sm">
-              <span>6:49:32 PM</span> / <span>00:00:03:289</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-36: Kiểm tra nút Next (Phân trang)</h5>
-<span class='badge badge-success'>11.18.2025 6:49:32 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:49:35 PM</span>
-<span class='badge badge-default'>00:00:03:289</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=36</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:49:35 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="37"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-37: Kiểm tra nút Previous (Phân trang)</p>
-            <p class="text-sm">
-              <span>6:49:36 PM</span> / <span>00:00:04:535</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-37: Kiểm tra nút Previous (Phân trang)</h5>
-<span class='badge badge-success'>11.18.2025 6:49:36 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:49:41 PM</span>
-<span class='badge badge-default'>00:00:04:535</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=37</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:49:41 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="38"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-38: Kiểm tra Slide ảnh (Carousel) có hiển thị</p>
-            <p class="text-sm">
-              <span>6:49:42 PM</span> / <span>00:00:02:502</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-38: Kiểm tra Slide ảnh (Carousel) có hiển thị</h5>
-<span class='badge badge-success'>11.18.2025 6:49:42 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:49:45 PM</span>
-<span class='badge badge-default'>00:00:02:502</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=38</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:49:45 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="39"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-39: Kiểm tra Refresh trang chủ</p>
-            <p class="text-sm">
-              <span>6:49:46 PM</span> / <span>00:00:02:413</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-39: Kiểm tra Refresh trang chủ</h5>
-<span class='badge badge-success'>11.18.2025 6:49:46 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:49:49 PM</span>
-<span class='badge badge-default'>00:00:02:413</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=39</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:49:49 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="40"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-40: Kiểm tra điều hướng về Home từ trang khác</p>
-            <p class="text-sm">
-              <span>6:49:50 PM</span> / <span>00:00:03:380</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-40: Kiểm tra điều hướng về Home từ trang khác</h5>
-<span class='badge badge-success'>11.18.2025 6:49:50 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:49:53 PM</span>
-<span class='badge badge-default'>00:00:03:380</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=40</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:49:53 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="41"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-41: Kiểm tra Logo trang web có hiển thị</p>
-            <p class="text-sm">
-              <span>6:49:54 PM</span> / <span>00:00:02:146</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-41: Kiểm tra Logo trang web có hiển thị</h5>
-<span class='badge badge-success'>11.18.2025 6:49:54 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:49:56 PM</span>
-<span class='badge badge-default'>00:00:02:146</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=41</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:49:56 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="42"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-42: Kiểm tra Footer có hiển thị</p>
-            <p class="text-sm">
-              <span>6:49:57 PM</span> / <span>00:00:02:317</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-42: Kiểm tra Footer có hiển thị</h5>
-<span class='badge badge-success'>11.18.2025 6:49:57 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:50:00 PM</span>
-<span class='badge badge-default'>00:00:02:317</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=42</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:50:00 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="43"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-43: Kiểm tra thông tin địa chỉ trong Footer</p>
-            <p class="text-sm">
-              <span>6:50:01 PM</span> / <span>00:00:02:228</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-43: Kiểm tra thông tin địa chỉ trong Footer</h5>
-<span class='badge badge-success'>11.18.2025 6:50:01 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:50:03 PM</span>
-<span class='badge badge-default'>00:00:02:228</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=43</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:50:03 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="44"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-44: Kiểm tra thông tin Email trong Footer</p>
-            <p class="text-sm">
-              <span>6:50:12 PM</span> / <span>00:00:01:301</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-44: Kiểm tra thông tin Email trong Footer</h5>
-<span class='badge badge-success'>11.18.2025 6:50:12 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:50:14 PM</span>
-<span class='badge badge-default'>00:00:01:301</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=44</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:50:14 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="45"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-45: Kiểm tra Footer vẫn hiển thị ở trang Giỏ hàng</p>
-            <p class="text-sm">
-              <span>6:50:15 PM</span> / <span>00:00:03:246</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-45: Kiểm tra Footer vẫn hiển thị ở trang Giỏ hàng</h5>
-<span class='badge badge-success'>11.18.2025 6:50:15 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:50:18 PM</span>
-<span class='badge badge-default'>00:00:03:246</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=45</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:50:18 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="46"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-46: Luồng E2E - Login -> Xem sản phẩm -> Logout</p>
-            <p class="text-sm">
-              <span>6:50:19 PM</span> / <span>00:00:06:370</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-46: Luồng E2E - Login -> Xem sản phẩm -> Logout</h5>
-<span class='badge badge-success'>11.18.2025 6:50:19 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:50:26 PM</span>
-<span class='badge badge-default'>00:00:06:370</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=46</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:50:26 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="47"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-47: Kiểm tra Tiêu đề trang web (Page Title)</p>
-            <p class="text-sm">
-              <span>6:50:27 PM</span> / <span>00:00:02:336</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-47: Kiểm tra Tiêu đề trang web (Page Title)</h5>
-<span class='badge badge-success'>11.18.2025 6:50:27 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:50:29 PM</span>
-<span class='badge badge-default'>00:00:02:336</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=47</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:50:29 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="48"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-48: Kiểm tra URL hiện tại</p>
-            <p class="text-sm">
-              <span>6:50:30 PM</span> / <span>00:00:02:174</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-48: Kiểm tra URL hiện tại</h5>
-<span class='badge badge-success'>11.18.2025 6:50:30 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:50:33 PM</span>
-<span class='badge badge-default'>00:00:02:174</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=48</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:50:33 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="49"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-49: Click Logo để quay về trang chủ</p>
-            <p class="text-sm">
-              <span>6:50:34 PM</span> / <span>00:00:04:109</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-49: Click Logo để quay về trang chủ</h5>
-<span class='badge badge-success'>11.18.2025 6:50:34 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:50:38 PM</span>
-<span class='badge badge-default'>00:00:04:109</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=49</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:50:38 PM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="50"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">TC-50: Kiểm tra sự tồn tại của thanh Menu chính</p>
-            <p class="text-sm">
-              <span>6:50:39 PM</span> / <span>00:00:02:325</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">TC-50: Kiểm tra sự tồn tại của thanh Menu chính</h5>
-<span class='badge badge-success'>11.18.2025 6:50:39 PM</span>
-<span class='badge badge-danger'>11.18.2025 6:50:41 PM</span>
-<span class='badge badge-default'>00:00:02:325</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=50</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>6:50:41 PM</td>
+        <td>11:55:48 PM</td>
         <td>
           Test Passed
         </td>
@@ -2308,15 +670,15 @@
 <li class="test-item">
 <div class="test-detail">
 <span class="meta">
-<span class='badge log badge-danger'>4</span>
+<span class='badge log badge-danger'>2</span>
 </span>
 <p class="name">java.lang.AssertionError</p>
-<p class="duration text-sm">4 tests</p>
+<p class="duration text-sm">2 tests</p>
 </div>
 <div class="test-contents d-none">
 <div class="info">
 <h4>java.lang.AssertionError</h4>
-<span status="fail" class='badge log badge-danger'>4 failed</span>
+<span status="fail" class='badge log badge-danger'>2 failed</span>
 </div>
 <table class='table table-sm mt-4'>
 <thead>
@@ -2329,30 +691,16 @@
 <tbody>
 <tr class="tag-test-status" status="fail">
 <td><span class="badge log fail-bg">Fail</span></td>
-<td>18:48:12 PM</td>
+<td>23:52:59 PM</td>
 <td>
-<a href="#" class="linked" test-id='28' id='28'>TC-28: Kiểm tra Mô tả sản phẩm có hiển thị</a>
+<a href="#" class="linked" test-id='1' id='1'>TC01: Đăng nhập thành công trên AutomationExercise</a>
 </td>
 </tr>
 <tr class="tag-test-status" status="fail">
 <td><span class="badge log fail-bg">Fail</span></td>
-<td>18:48:18 PM</td>
+<td>23:54:18 PM</td>
 <td>
-<a href="#" class="linked" test-id='29' id='29'>TC-29: Kiểm tra Hình ảnh sản phẩm có hiển thị</a>
-</td>
-</tr>
-<tr class="tag-test-status" status="fail">
-<td><span class="badge log fail-bg">Fail</span></td>
-<td>18:49:02 PM</td>
-<td>
-<a href="#" class="linked" test-id='33' id='33'>TC-33: Thêm nhiều sản phẩm vào giỏ</a>
-</td>
-</tr>
-<tr class="tag-test-status" status="fail">
-<td><span class="badge log fail-bg">Fail</span></td>
-<td>18:49:22 PM</td>
-<td>
-<a href="#" class="linked" test-id='34' id='34'>TC-34: Kiểm tra giỏ hàng trống khi chưa mua gì</a>
+<a href="#" class="linked" test-id='5' id='5'>TC05: Đăng ký thất bại - Email đã tồn tại</a>
 </td>
 </tr>
 </tbody>
@@ -2372,25 +720,25 @@
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0">Started</p>
-<h3>Nov 18, 2025 06:45:08 PM</h3>
+<h3>Dec 6, 2025 11:52:52 PM</h3>
 </div></div>
 </div>
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0">Ended</p>
-<h3>Nov 18, 2025 06:50:42 PM</h3>
+<h3>Dec 6, 2025 11:55:48 PM</h3>
 </div></div>
 </div>
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0 text-pass">Tests Passed</p>
-<h3>46</h3>
+<h3>10</h3>
 </div></div>
 </div>
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0 text-fail">Tests Failed</p>
-<h3>4</h3>
+<h3>2</h3>
 </div></div>
 </div>
 </div>
@@ -2406,12 +754,12 @@
 </div>
 </div>
 <div class="card-footer">
-<div><small data-tooltip='92%'>
-<b>46</b> tests passed
+<div><small data-tooltip='83%'>
+<b>10</b> tests passed
 </small>
 </div>
 <div>
-<small data-tooltip='8%'><b>4</b> tests failed,
+<small data-tooltip='16%'><b>2</b> tests failed,
 <b>0</b> skipped, <b data-tooltip='0%'>0</b> others
 </small>
 </div>
@@ -2429,9 +777,9 @@
 </div>
 </div>
 <div class="card-footer">
-<div><small data-tooltip='85%'><b>46</b> events passed</small></div>
+<div><small data-tooltip='71%'><b>10</b> events passed</small></div>
 <div>
-<small data-tooltip='14%'><b>8</b> events failed,
+<small data-tooltip='28%'><b>4</b> events failed,
 <b data-tooltip='%'>0</b> others
 </small>
 </div>
@@ -2448,7 +796,7 @@
 </div></div>
 <script>
 var timeline = {
-"TC-01: Kiểm tra Thêm vào giỏ hàng thành công":6.782,"TC-02: Kiểm tra sản phẩm có trong giỏ hàng":7.753,"TC-03: Kiểm tra Đăng ký thành công":4.606,"TC-04: Kiểm tra Đăng ký thất bại (Bỏ trống Mật khẩu)":3.122,"TC-05: Kiểm tra Đăng ký thất bại (Bỏ trống Tên đăng nhập)":3.375,"TC-06: Kiểm tra Đăng ký BVA - Username cực dài (50 ký tự)":4.21,"TC-07: Kiểm tra Đăng ký BVA - Username chứa ký tự đặc biệt":4.748,"TC-08: Đăng nhập thành công":5.34,"TC-09: Đăng nhập thất bại - Sai mật khẩu":4.641,"TC-10: Đăng nhập thất bại - Tài khoản không tồn tại":4.722,"TC-11: Đăng nhập thất bại - Để trống Username (ECP)":3.254,"TC-12: Đăng nhập thất bại - Để trống Password (ECP)":3.46,"TC-13: Gửi liên hệ thành công (Full info)":4.171,"TC-14: Gửi liên hệ thành công (Chỉ có Email)":3.562,"TC-15: Gửi liên hệ (ECP) - Email không đúng định dạng":4.291,"TC-16: Gửi liên hệ (BVA) - Tin nhắn cực dài":4.116,"TC-17: Thanh toán thành công (Happy Path)":18.021,"TC-18: Thanh toán thất bại - Bỏ trống Tên (Check Alert)":7.972,"TC-19: Thanh toán thất bại - Bỏ trống Thẻ tín dụng (Check Alert)":8.076,"TC-20: Mua 2 sản phẩm cùng lúc":10.095,"TC-21: Kiểm tra lọc danh mục Phones":5.569,"TC-22: Kiểm tra lọc danh mục Laptops":5.23,"TC-23: Kiểm tra lọc danh mục Monitors":5.608,"TC-24: Kiểm tra mở/đóng About Us":3.556,"TC-25: Kiểm tra chức năng Đăng xuất (Logout)":5.986,"TC-26: Kiểm tra Tên sản phẩm hiển thị đúng":4.665,"TC-27: Kiểm tra Giá sản phẩm hiển thị đúng":5.61,"TC-28: Kiểm tra Mô tả sản phẩm có hiển thị":3.918,"TC-29: Kiểm tra Hình ảnh sản phẩm có hiển thị":3.416,"TC-30: Kiểm tra sự tồn tại của nút Add to cart":5.961,"TC-31: Xóa sản phẩm khỏi giỏ hàng":21.041,"TC-32: Kiểm tra Tổng tiền (Total Price) hiển thị":8.095,"TC-33: Thêm nhiều sản phẩm vào giỏ":19.153,"TC-34: Kiểm tra giỏ hàng trống khi chưa mua gì":4.498,"TC-35: Kiểm tra nút Place Order hiển thị":3.102,"TC-36: Kiểm tra nút Next (Phân trang)":3.289,"TC-37: Kiểm tra nút Previous (Phân trang)":4.535,"TC-38: Kiểm tra Slide ảnh (Carousel) có hiển thị":2.502,"TC-39: Kiểm tra Refresh trang chủ":2.413,"TC-40: Kiểm tra điều hướng về Home từ trang khác":3.38,"TC-41: Kiểm tra Logo trang web có hiển thị":2.146,"TC-42: Kiểm tra Footer có hiển thị":2.317,"TC-43: Kiểm tra thông tin địa chỉ trong Footer":2.228,"TC-44: Kiểm tra thông tin Email trong Footer":1.301,"TC-45: Kiểm tra Footer vẫn hiển thị ở trang Giỏ hàng":3.246,"TC-46: Luồng E2E - Login -> Xem sản phẩm -> Logout":6.37,"TC-47: Kiểm tra Tiêu đề trang web (Page Title)":2.336,"TC-48: Kiểm tra URL hiện tại":2.174,"TC-49: Click Logo để quay về trang chủ":4.109,"TC-50: Kiểm tra sự tồn tại của thanh Menu chính":2.325
+"TC01: Đăng nhập thành công trên AutomationExercise":12.449,"TC02: Đăng ký tài khoản mới và Đăng nhập lại":16.594,"TC03: Login thất bại - Sai Email":14.008,"TC04: Login thất bại - Sai Password":12.814,"TC05: Đăng ký thất bại - Email đã tồn tại":3.189,"TC06: Login với Email để trống":11.754,"TC07: Login với Password để trống":12.802,"TC08: Gửi liên hệ (Contact Us)":4.692,"TC09: Đăng ký nhận tin (Subscription) tại Homepage":0.243,"TC10: Đăng ký nhận tin (Subscription) tại Cart Page":1.287,"TC11: Kiểm tra trang Test Cases":1.135,"TC12: Kiểm tra Logo trang web":0.052
 };
 </script>
 <div class="row">
@@ -2475,8 +823,8 @@ var timeline = {
 <script>
 var statusGroup = {
 parentCount: 5,
-passParent: 46,
-failParent: 4,
+passParent: 10,
+failParent: 2,
 warningParent: 0,
 skipParent: 0,
 childCount: 5,
@@ -2492,8 +840,8 @@ warningGrandChild: 0,
 skipGrandChild: 0,
 infoGrandChild: 0,
 eventsCount: 5,
-passEvents: 46,
-failEvents: 8,
+passEvents: 10,
+failEvents: 4,
 warningEvents: 0,
 skipEvents: 0,
 infoEvents: 0

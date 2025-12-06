@@ -6,22 +6,20 @@
   </listeners>
   <test thread-count="5" name="Full Regression Test(failed)">
     <classes>
-      <class name="tests.CartManagementTest">
+      <class name="tests.AuthTest">
         <methods>
           <include name="setup"/>
           <include name="tearDown"/>
-          <include name="TC34_CheckEmptyCart"/>
-          <include name="TC33_AddMultipleItems"/>
+          <include name="TC05_RegisterFail_ExistingEmail"/>
         </methods>
-      </class> <!-- tests.CartManagementTest -->
-      <class name="tests.ProductDetailTest">
+      </class> <!-- tests.AuthTest -->
+      <class name="tests.LoginTest">
         <methods>
           <include name="setup"/>
           <include name="tearDown"/>
-          <include name="TC29_VerifyProductImage"/>
-          <include name="TC28_VerifyProductDescription"/>
+          <include name="TC01_LoginSuccess"/>
         </methods>
-      </class> <!-- tests.ProductDetailTest -->
+      </class> <!-- tests.LoginTest -->
     </classes>
   </test> <!-- Full Regression Test(failed) -->
 </suite> <!-- Failed suite [DemoBlaze Test Suite] -->

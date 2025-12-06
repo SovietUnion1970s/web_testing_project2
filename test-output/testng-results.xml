@@ -1,438 +1,166 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="50" passed="46" failed="4" skipped="0">
+<testng-results ignored="0" total="12" passed="10" failed="2" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-11-18T18:45:08 GMT+07:00" name="DemoBlaze Test Suite" finished-at="2025-11-18T18:50:42 GMT+07:00" duration-ms="333608">
+  <suite started-at="2025-12-06T23:52:53 GMT+07:00" name="DemoBlaze Test Suite" finished-at="2025-12-06T23:55:48 GMT+07:00" duration-ms="175401">
     <groups>
     </groups>
-    <test started-at="2025-11-18T18:45:08 GMT+07:00" name="Full Regression Test" finished-at="2025-11-18T18:50:42 GMT+07:00" duration-ms="333608">
+    <test started-at="2025-12-06T23:52:53 GMT+07:00" name="Full Regression Test" finished-at="2025-12-06T23:55:48 GMT+07:00" duration-ms="175401">
       <class name="tests.LoginTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@73eb439a]" started-at="2025-11-18T18:45:49 GMT+07:00" name="setup" finished-at="2025-11-18T18:45:50 GMT+07:00" duration-ms="990" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@4b013c76]" started-at="2025-12-06T23:52:53 GMT+07:00" name="setup" finished-at="2025-12-06T23:52:59 GMT+07:00" duration-ms="6371" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="TC08_LoginSuccess()[pri:0, instance:tests.LoginTest@73eb439a]" started-at="2025-11-18T18:45:50 GMT+07:00" name="TC08_LoginSuccess" description="TC-08: Đăng nhập thành công" finished-at="2025-11-18T18:45:55 GMT+07:00" duration-ms="5341" status="PASS">
+        <test-method signature="TC01_LoginSuccess()[pri:0, instance:tests.LoginTest@4b013c76]" started-at="2025-12-06T23:52:59 GMT+07:00" name="TC01_LoginSuccess" description="TC01: Đăng nhập thành công trên AutomationExercise" finished-at="2025-12-06T23:53:12 GMT+07:00" duration-ms="12470" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Đăng nhập thất bại! expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Đăng nhập thất bại! expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at tests.LoginTest.TC01_LoginSuccess(LoginTest.java:22)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- TC08_LoginSuccess -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@73eb439a]" started-at="2025-11-18T18:45:55 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:45:56 GMT+07:00" duration-ms="216" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@73eb439a]" started-at="2025-11-18T18:45:56 GMT+07:00" name="setup" finished-at="2025-11-18T18:45:57 GMT+07:00" duration-ms="1030" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC09_LoginFail_WrongPassword()[pri:0, instance:tests.LoginTest@73eb439a]" started-at="2025-11-18T18:45:57 GMT+07:00" name="TC09_LoginFail_WrongPassword" description="TC-09: Đăng nhập thất bại - Sai mật khẩu" finished-at="2025-11-18T18:46:01 GMT+07:00" duration-ms="4642" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC09_LoginFail_WrongPassword -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@73eb439a]" started-at="2025-11-18T18:46:01 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:46:01 GMT+07:00" duration-ms="177" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@73eb439a]" started-at="2025-11-18T18:46:01 GMT+07:00" name="setup" finished-at="2025-11-18T18:46:02 GMT+07:00" duration-ms="1004" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC10_LoginFail_UserNotFound()[pri:0, instance:tests.LoginTest@73eb439a]" started-at="2025-11-18T18:46:02 GMT+07:00" name="TC10_LoginFail_UserNotFound" description="TC-10: Đăng nhập thất bại - Tài khoản không tồn tại" finished-at="2025-11-18T18:46:07 GMT+07:00" duration-ms="4720" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC10_LoginFail_UserNotFound -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@73eb439a]" started-at="2025-11-18T18:46:07 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:46:07 GMT+07:00" duration-ms="235" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@73eb439a]" started-at="2025-11-18T18:46:07 GMT+07:00" name="setup" finished-at="2025-11-18T18:46:08 GMT+07:00" duration-ms="1001" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC11_LoginFail_EmptyUsername()[pri:0, instance:tests.LoginTest@73eb439a]" started-at="2025-11-18T18:46:08 GMT+07:00" name="TC11_LoginFail_EmptyUsername" description="TC-11: Đăng nhập thất bại - Để trống Username (ECP)" finished-at="2025-11-18T18:46:12 GMT+07:00" duration-ms="3254" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC11_LoginFail_EmptyUsername -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@73eb439a]" started-at="2025-11-18T18:46:12 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:46:12 GMT+07:00" duration-ms="195" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@73eb439a]" started-at="2025-11-18T18:46:12 GMT+07:00" name="setup" finished-at="2025-11-18T18:46:13 GMT+07:00" duration-ms="920" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC12_LoginFail_EmptyPassword()[pri:0, instance:tests.LoginTest@73eb439a]" started-at="2025-11-18T18:46:13 GMT+07:00" name="TC12_LoginFail_EmptyPassword" description="TC-12: Đăng nhập thất bại - Để trống Password (ECP)" finished-at="2025-11-18T18:46:16 GMT+07:00" duration-ms="3461" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC12_LoginFail_EmptyPassword -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@73eb439a]" started-at="2025-11-18T18:46:16 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:46:16 GMT+07:00" duration-ms="182" status="PASS">
+        </test-method> <!-- TC01_LoginSuccess -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@4b013c76]" started-at="2025-12-06T23:53:12 GMT+07:00" name="tearDown" finished-at="2025-12-06T23:53:12 GMT+07:00" duration-ms="157" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- tests.LoginTest -->
-      <class name="tests.HomeFeaturesTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.HomeFeaturesTest@35841320]" started-at="2025-11-18T18:49:31 GMT+07:00" name="setup" finished-at="2025-11-18T18:49:32 GMT+07:00" duration-ms="1029" status="PASS">
+      <class name="tests.GeneralTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.GeneralTest@cecf639]" started-at="2025-12-06T23:54:59 GMT+07:00" name="setup" finished-at="2025-12-06T23:55:07 GMT+07:00" duration-ms="8468" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="TC36_PaginationNext()[pri:0, instance:tests.HomeFeaturesTest@35841320]" started-at="2025-11-18T18:49:32 GMT+07:00" name="TC36_PaginationNext" description="TC-36: Kiểm tra nút Next (Phân trang)" finished-at="2025-11-18T18:49:35 GMT+07:00" duration-ms="3291" status="PASS">
+        <test-method signature="TC08_ContactUs()[pri:0, instance:tests.GeneralTest@cecf639]" started-at="2025-12-06T23:55:07 GMT+07:00" name="TC08_ContactUs" description="TC08: Gửi liên hệ (Contact Us)" finished-at="2025-12-06T23:55:12 GMT+07:00" duration-ms="4692" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- TC36_PaginationNext -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.HomeFeaturesTest@35841320]" started-at="2025-11-18T18:49:35 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:49:35 GMT+07:00" duration-ms="252" status="PASS">
+        </test-method> <!-- TC08_ContactUs -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.GeneralTest@cecf639]" started-at="2025-12-06T23:55:12 GMT+07:00" name="tearDown" finished-at="2025-12-06T23:55:12 GMT+07:00" duration-ms="192" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.HomeFeaturesTest@35841320]" started-at="2025-11-18T18:49:35 GMT+07:00" name="setup" finished-at="2025-11-18T18:49:36 GMT+07:00" duration-ms="940" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.GeneralTest@cecf639]" started-at="2025-12-06T23:55:12 GMT+07:00" name="setup" finished-at="2025-12-06T23:55:18 GMT+07:00" duration-ms="5936" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="TC37_PaginationPrevious()[pri:0, instance:tests.HomeFeaturesTest@35841320]" started-at="2025-11-18T18:49:36 GMT+07:00" name="TC37_PaginationPrevious" description="TC-37: Kiểm tra nút Previous (Phân trang)" finished-at="2025-11-18T18:49:41 GMT+07:00" duration-ms="4536" status="PASS">
+        <test-method signature="TC09_Subscription_HomePage()[pri:0, instance:tests.GeneralTest@cecf639]" started-at="2025-12-06T23:55:18 GMT+07:00" name="TC09_Subscription_HomePage" description="TC09: Đăng ký nhận tin (Subscription) tại Homepage" finished-at="2025-12-06T23:55:18 GMT+07:00" duration-ms="244" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- TC37_PaginationPrevious -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.HomeFeaturesTest@35841320]" started-at="2025-11-18T18:49:41 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:49:41 GMT+07:00" duration-ms="260" status="PASS">
+        </test-method> <!-- TC09_Subscription_HomePage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.GeneralTest@cecf639]" started-at="2025-12-06T23:55:18 GMT+07:00" name="tearDown" finished-at="2025-12-06T23:55:19 GMT+07:00" duration-ms="192" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.HomeFeaturesTest@35841320]" started-at="2025-11-18T18:49:41 GMT+07:00" name="setup" finished-at="2025-11-18T18:49:42 GMT+07:00" duration-ms="1109" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.GeneralTest@cecf639]" started-at="2025-12-06T23:55:19 GMT+07:00" name="setup" finished-at="2025-12-06T23:55:29 GMT+07:00" duration-ms="9876" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="TC38_CheckCarouselDisplay()[pri:0, instance:tests.HomeFeaturesTest@35841320]" started-at="2025-11-18T18:49:42 GMT+07:00" name="TC38_CheckCarouselDisplay" description="TC-38: Kiểm tra Slide ảnh (Carousel) có hiển thị" finished-at="2025-11-18T18:49:45 GMT+07:00" duration-ms="2502" status="PASS">
+        <test-method signature="TC10_Subscription_CartPage()[pri:0, instance:tests.GeneralTest@cecf639]" started-at="2025-12-06T23:55:29 GMT+07:00" name="TC10_Subscription_CartPage" description="TC10: Đăng ký nhận tin (Subscription) tại Cart Page" finished-at="2025-12-06T23:55:30 GMT+07:00" duration-ms="1288" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- TC38_CheckCarouselDisplay -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.HomeFeaturesTest@35841320]" started-at="2025-11-18T18:49:45 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:49:45 GMT+07:00" duration-ms="235" status="PASS">
+        </test-method> <!-- TC10_Subscription_CartPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.GeneralTest@cecf639]" started-at="2025-12-06T23:55:30 GMT+07:00" name="tearDown" finished-at="2025-12-06T23:55:30 GMT+07:00" duration-ms="225" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.HomeFeaturesTest@35841320]" started-at="2025-11-18T18:49:45 GMT+07:00" name="setup" finished-at="2025-11-18T18:49:46 GMT+07:00" duration-ms="1060" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.GeneralTest@cecf639]" started-at="2025-12-06T23:55:30 GMT+07:00" name="setup" finished-at="2025-12-06T23:55:36 GMT+07:00" duration-ms="6057" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="TC39_ReloadHomePage()[pri:0, instance:tests.HomeFeaturesTest@35841320]" started-at="2025-11-18T18:49:46 GMT+07:00" name="TC39_ReloadHomePage" description="TC-39: Kiểm tra Refresh trang chủ" finished-at="2025-11-18T18:49:49 GMT+07:00" duration-ms="2414" status="PASS">
+        <test-method signature="TC11_VerifyTestCasesPage()[pri:0, instance:tests.GeneralTest@cecf639]" started-at="2025-12-06T23:55:36 GMT+07:00" name="TC11_VerifyTestCasesPage" description="TC11: Kiểm tra trang Test Cases" finished-at="2025-12-06T23:55:37 GMT+07:00" duration-ms="1135" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- TC39_ReloadHomePage -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.HomeFeaturesTest@35841320]" started-at="2025-11-18T18:49:49 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:49:49 GMT+07:00" duration-ms="177" status="PASS">
+        </test-method> <!-- TC11_VerifyTestCasesPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.GeneralTest@cecf639]" started-at="2025-12-06T23:55:37 GMT+07:00" name="tearDown" finished-at="2025-12-06T23:55:37 GMT+07:00" duration-ms="199" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.HomeFeaturesTest@35841320]" started-at="2025-11-18T18:49:49 GMT+07:00" name="setup" finished-at="2025-11-18T18:49:50 GMT+07:00" duration-ms="862" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.GeneralTest@cecf639]" started-at="2025-12-06T23:55:37 GMT+07:00" name="setup" finished-at="2025-12-06T23:55:48 GMT+07:00" duration-ms="10444" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="TC40_NavigateBackHome()[pri:0, instance:tests.HomeFeaturesTest@35841320]" started-at="2025-11-18T18:49:50 GMT+07:00" name="TC40_NavigateBackHome" description="TC-40: Kiểm tra điều hướng về Home từ trang khác" finished-at="2025-11-18T18:49:53 GMT+07:00" duration-ms="3381" status="PASS">
+        <test-method signature="TC12_VerifyLogo()[pri:0, instance:tests.GeneralTest@cecf639]" started-at="2025-12-06T23:55:48 GMT+07:00" name="TC12_VerifyLogo" description="TC12: Kiểm tra Logo trang web" finished-at="2025-12-06T23:55:48 GMT+07:00" duration-ms="50" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- TC40_NavigateBackHome -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.HomeFeaturesTest@35841320]" started-at="2025-11-18T18:49:53 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:49:53 GMT+07:00" duration-ms="157" status="PASS">
+        </test-method> <!-- TC12_VerifyLogo -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.GeneralTest@cecf639]" started-at="2025-12-06T23:55:48 GMT+07:00" name="tearDown" finished-at="2025-12-06T23:55:48 GMT+07:00" duration-ms="206" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-      </class> <!-- tests.HomeFeaturesTest -->
-      <class name="tests.SignUpTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.SignUpTest@19932c16]" started-at="2025-11-18T18:45:25 GMT+07:00" name="setup" finished-at="2025-11-18T18:45:25 GMT+07:00" duration-ms="643" status="PASS">
+      </class> <!-- tests.GeneralTest -->
+      <class name="tests.AuthTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.AuthTest@14028087]" started-at="2025-12-06T23:53:34 GMT+07:00" name="setup" finished-at="2025-12-06T23:53:40 GMT+07:00" duration-ms="5693" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="TC03_SuccessfulSignUp()[pri:0, instance:tests.SignUpTest@19932c16]" started-at="2025-11-18T18:45:25 GMT+07:00" name="TC03_SuccessfulSignUp" description="TC-03: Kiểm tra Đăng ký thành công" finished-at="2025-11-18T18:45:30 GMT+07:00" duration-ms="4609" status="PASS">
+        <test-method signature="TC03_LoginFail_IncorrectEmail()[pri:0, instance:tests.AuthTest@14028087]" started-at="2025-12-06T23:53:40 GMT+07:00" name="TC03_LoginFail_IncorrectEmail" description="TC03: Login thất bại - Sai Email" finished-at="2025-12-06T23:53:54 GMT+07:00" duration-ms="14009" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- TC03_SuccessfulSignUp -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SignUpTest@19932c16]" started-at="2025-11-18T18:45:30 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:45:30 GMT+07:00" duration-ms="164" status="PASS">
+        </test-method> <!-- TC03_LoginFail_IncorrectEmail -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AuthTest@14028087]" started-at="2025-12-06T23:53:54 GMT+07:00" name="tearDown" finished-at="2025-12-06T23:53:54 GMT+07:00" duration-ms="323" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.SignUpTest@19932c16]" started-at="2025-11-18T18:45:30 GMT+07:00" name="setup" finished-at="2025-11-18T18:45:31 GMT+07:00" duration-ms="682" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.AuthTest@14028087]" started-at="2025-12-06T23:53:54 GMT+07:00" name="setup" finished-at="2025-12-06T23:54:00 GMT+07:00" duration-ms="5592" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="TC04_SignUpWithEmptyPassword()[pri:0, instance:tests.SignUpTest@19932c16]" started-at="2025-11-18T18:45:31 GMT+07:00" name="TC04_SignUpWithEmptyPassword" description="TC-04: Kiểm tra Đăng ký thất bại (Bỏ trống Mật khẩu)" finished-at="2025-11-18T18:45:34 GMT+07:00" duration-ms="3124" status="PASS">
+        <test-method signature="TC04_LoginFail_IncorrectPassword()[pri:0, instance:tests.AuthTest@14028087]" started-at="2025-12-06T23:54:00 GMT+07:00" name="TC04_LoginFail_IncorrectPassword" description="TC04: Login thất bại - Sai Password" finished-at="2025-12-06T23:54:12 GMT+07:00" duration-ms="12812" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- TC04_SignUpWithEmptyPassword -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SignUpTest@19932c16]" started-at="2025-11-18T18:45:34 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:45:34 GMT+07:00" duration-ms="123" status="PASS">
+        </test-method> <!-- TC04_LoginFail_IncorrectPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AuthTest@14028087]" started-at="2025-12-06T23:54:12 GMT+07:00" name="tearDown" finished-at="2025-12-06T23:54:13 GMT+07:00" duration-ms="180" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.SignUpTest@19932c16]" started-at="2025-11-18T18:45:34 GMT+07:00" name="setup" finished-at="2025-11-18T18:45:35 GMT+07:00" duration-ms="653" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.AuthTest@14028087]" started-at="2025-12-06T23:54:13 GMT+07:00" name="setup" finished-at="2025-12-06T23:54:18 GMT+07:00" duration-ms="5872" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="TC05_SignUpWithEmptyUsername()[pri:0, instance:tests.SignUpTest@19932c16]" started-at="2025-11-18T18:45:35 GMT+07:00" name="TC05_SignUpWithEmptyUsername" description="TC-05: Kiểm tra Đăng ký thất bại (Bỏ trống Tên đăng nhập)" finished-at="2025-11-18T18:45:38 GMT+07:00" duration-ms="3376" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC05_SignUpWithEmptyUsername -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SignUpTest@19932c16]" started-at="2025-11-18T18:45:38 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:45:38 GMT+07:00" duration-ms="134" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.SignUpTest@19932c16]" started-at="2025-11-18T18:45:38 GMT+07:00" name="setup" finished-at="2025-11-18T18:45:39 GMT+07:00" duration-ms="702" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC06_SignUp_BVA_MaxLenUsername()[pri:0, instance:tests.SignUpTest@19932c16]" started-at="2025-11-18T18:45:39 GMT+07:00" name="TC06_SignUp_BVA_MaxLenUsername" description="TC-06: Kiểm tra Đăng ký BVA - Username cực dài (50 ký tự)" finished-at="2025-11-18T18:45:43 GMT+07:00" duration-ms="4211" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC06_SignUp_BVA_MaxLenUsername -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SignUpTest@19932c16]" started-at="2025-11-18T18:45:43 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:45:43 GMT+07:00" duration-ms="158" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.SignUpTest@19932c16]" started-at="2025-11-18T18:45:43 GMT+07:00" name="setup" finished-at="2025-11-18T18:45:44 GMT+07:00" duration-ms="633" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC07_SignUp_BVA_SpecialChars()[pri:0, instance:tests.SignUpTest@19932c16]" started-at="2025-11-18T18:45:44 GMT+07:00" name="TC07_SignUp_BVA_SpecialChars" description="TC-07: Kiểm tra Đăng ký BVA - Username chứa ký tự đặc biệt" finished-at="2025-11-18T18:45:49 GMT+07:00" duration-ms="4746" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC07_SignUp_BVA_SpecialChars -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SignUpTest@19932c16]" started-at="2025-11-18T18:45:49 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:45:49 GMT+07:00" duration-ms="201" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- tests.SignUpTest -->
-      <class name="tests.ContactTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ContactTest@514646ef]" started-at="2025-11-18T18:46:16 GMT+07:00" name="setup" finished-at="2025-11-18T18:46:18 GMT+07:00" duration-ms="1217" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC13_ContactSuccess_FullInfo()[pri:0, instance:tests.ContactTest@514646ef]" started-at="2025-11-18T18:46:18 GMT+07:00" name="TC13_ContactSuccess_FullInfo" description="TC-13: Gửi liên hệ thành công (Full info)" finished-at="2025-11-18T18:46:22 GMT+07:00" duration-ms="4171" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC13_ContactSuccess_FullInfo -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ContactTest@514646ef]" started-at="2025-11-18T18:46:22 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:46:22 GMT+07:00" duration-ms="192" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ContactTest@514646ef]" started-at="2025-11-18T18:46:22 GMT+07:00" name="setup" finished-at="2025-11-18T18:46:23 GMT+07:00" duration-ms="971" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC14_ContactSuccess_OnlyEmail()[pri:0, instance:tests.ContactTest@514646ef]" started-at="2025-11-18T18:46:23 GMT+07:00" name="TC14_ContactSuccess_OnlyEmail" description="TC-14: Gửi liên hệ thành công (Chỉ có Email)" finished-at="2025-11-18T18:46:27 GMT+07:00" duration-ms="3563" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC14_ContactSuccess_OnlyEmail -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ContactTest@514646ef]" started-at="2025-11-18T18:46:27 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:46:27 GMT+07:00" duration-ms="211" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ContactTest@514646ef]" started-at="2025-11-18T18:46:27 GMT+07:00" name="setup" finished-at="2025-11-18T18:46:28 GMT+07:00" duration-ms="991" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC15_Contact_InvalidEmailFormat()[pri:0, instance:tests.ContactTest@514646ef]" started-at="2025-11-18T18:46:28 GMT+07:00" name="TC15_Contact_InvalidEmailFormat" description="TC-15: Gửi liên hệ (ECP) - Email không đúng định dạng" finished-at="2025-11-18T18:46:32 GMT+07:00" duration-ms="4292" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC15_Contact_InvalidEmailFormat -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ContactTest@514646ef]" started-at="2025-11-18T18:46:32 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:46:32 GMT+07:00" duration-ms="183" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ContactTest@514646ef]" started-at="2025-11-18T18:46:32 GMT+07:00" name="setup" finished-at="2025-11-18T18:46:33 GMT+07:00" duration-ms="1020" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC16_Contact_LongMessage()[pri:0, instance:tests.ContactTest@514646ef]" started-at="2025-11-18T18:46:33 GMT+07:00" name="TC16_Contact_LongMessage" description="TC-16: Gửi liên hệ (BVA) - Tin nhắn cực dài" finished-at="2025-11-18T18:46:37 GMT+07:00" duration-ms="4117" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC16_Contact_LongMessage -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ContactTest@514646ef]" started-at="2025-11-18T18:46:37 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:46:38 GMT+07:00" duration-ms="266" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- tests.ContactTest -->
-      <class name="tests.FooterTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FooterTest@61c4eee0]" started-at="2025-11-18T18:49:53 GMT+07:00" name="setup" finished-at="2025-11-18T18:49:54 GMT+07:00" duration-ms="874" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC41_VerifyBrandLogo()[pri:0, instance:tests.FooterTest@61c4eee0]" started-at="2025-11-18T18:49:54 GMT+07:00" name="TC41_VerifyBrandLogo" description="TC-41: Kiểm tra Logo trang web có hiển thị" finished-at="2025-11-18T18:49:56 GMT+07:00" duration-ms="2146" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC41_VerifyBrandLogo -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FooterTest@61c4eee0]" started-at="2025-11-18T18:49:56 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:49:56 GMT+07:00" duration-ms="230" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FooterTest@61c4eee0]" started-at="2025-11-18T18:49:56 GMT+07:00" name="setup" finished-at="2025-11-18T18:49:57 GMT+07:00" duration-ms="992" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC42_VerifyFooterDisplay()[pri:0, instance:tests.FooterTest@61c4eee0]" started-at="2025-11-18T18:49:57 GMT+07:00" name="TC42_VerifyFooterDisplay" description="TC-42: Kiểm tra Footer có hiển thị" finished-at="2025-11-18T18:50:00 GMT+07:00" duration-ms="2318" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC42_VerifyFooterDisplay -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FooterTest@61c4eee0]" started-at="2025-11-18T18:50:00 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:50:00 GMT+07:00" duration-ms="238" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FooterTest@61c4eee0]" started-at="2025-11-18T18:50:00 GMT+07:00" name="setup" finished-at="2025-11-18T18:50:01 GMT+07:00" duration-ms="945" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC43_VerifyFooterAddress()[pri:0, instance:tests.FooterTest@61c4eee0]" started-at="2025-11-18T18:50:01 GMT+07:00" name="TC43_VerifyFooterAddress" description="TC-43: Kiểm tra thông tin địa chỉ trong Footer" finished-at="2025-11-18T18:50:03 GMT+07:00" duration-ms="2229" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC43_VerifyFooterAddress -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FooterTest@61c4eee0]" started-at="2025-11-18T18:50:03 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:50:03 GMT+07:00" duration-ms="295" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FooterTest@61c4eee0]" started-at="2025-11-18T18:50:03 GMT+07:00" name="setup" finished-at="2025-11-18T18:50:12 GMT+07:00" duration-ms="9034" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC44_VerifyFooterEmail()[pri:0, instance:tests.FooterTest@61c4eee0]" started-at="2025-11-18T18:50:12 GMT+07:00" name="TC44_VerifyFooterEmail" description="TC-44: Kiểm tra thông tin Email trong Footer" finished-at="2025-11-18T18:50:14 GMT+07:00" duration-ms="1301" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC44_VerifyFooterEmail -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FooterTest@61c4eee0]" started-at="2025-11-18T18:50:14 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:50:14 GMT+07:00" duration-ms="270" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FooterTest@61c4eee0]" started-at="2025-11-18T18:50:14 GMT+07:00" name="setup" finished-at="2025-11-18T18:50:15 GMT+07:00" duration-ms="987" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC45_VerifyFooterInCartPage()[pri:0, instance:tests.FooterTest@61c4eee0]" started-at="2025-11-18T18:50:15 GMT+07:00" name="TC45_VerifyFooterInCartPage" description="TC-45: Kiểm tra Footer vẫn hiển thị ở trang Giỏ hàng" finished-at="2025-11-18T18:50:18 GMT+07:00" duration-ms="3248" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC45_VerifyFooterInCartPage -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FooterTest@61c4eee0]" started-at="2025-11-18T18:50:18 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:50:18 GMT+07:00" duration-ms="257" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- tests.FooterTest -->
-      <class name="tests.CartTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.CartTest@1a75e76a]" started-at="2025-11-18T18:45:08 GMT+07:00" name="setup" finished-at="2025-11-18T18:45:09 GMT+07:00" duration-ms="1090" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC01_AddProductToCart()[pri:0, instance:tests.CartTest@1a75e76a]" started-at="2025-11-18T18:45:09 GMT+07:00" name="TC01_AddProductToCart" description="TC-01: Kiểm tra Thêm vào giỏ hàng thành công" finished-at="2025-11-18T18:45:16 GMT+07:00" duration-ms="6805" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC01_AddProductToCart -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CartTest@1a75e76a]" started-at="2025-11-18T18:45:16 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:45:16 GMT+07:00" duration-ms="185" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.CartTest@1a75e76a]" started-at="2025-11-18T18:45:16 GMT+07:00" name="setup" finished-at="2025-11-18T18:45:17 GMT+07:00" duration-ms="652" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC02_VerifyProductIsInCart()[pri:0, instance:tests.CartTest@1a75e76a]" started-at="2025-11-18T18:45:17 GMT+07:00" name="TC02_VerifyProductIsInCart" description="TC-02: Kiểm tra sản phẩm có trong giỏ hàng" finished-at="2025-11-18T18:45:25 GMT+07:00" duration-ms="7756" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC02_VerifyProductIsInCart -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CartTest@1a75e76a]" started-at="2025-11-18T18:45:25 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:45:25 GMT+07:00" duration-ms="190" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- tests.CartTest -->
-      <class name="tests.EndToEndTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.EndToEndTest@6f10d5b6]" started-at="2025-11-18T18:50:18 GMT+07:00" name="setup" finished-at="2025-11-18T18:50:19 GMT+07:00" duration-ms="782" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC46_LoginViewLogout()[pri:0, instance:tests.EndToEndTest@6f10d5b6]" started-at="2025-11-18T18:50:19 GMT+07:00" name="TC46_LoginViewLogout" description="TC-46: Luồng E2E - Login -&gt; Xem sản phẩm -&gt; Logout" finished-at="2025-11-18T18:50:26 GMT+07:00" duration-ms="6370" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC46_LoginViewLogout -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.EndToEndTest@6f10d5b6]" started-at="2025-11-18T18:50:26 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:50:26 GMT+07:00" duration-ms="261" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.EndToEndTest@6f10d5b6]" started-at="2025-11-18T18:50:26 GMT+07:00" name="setup" finished-at="2025-11-18T18:50:27 GMT+07:00" duration-ms="1000" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC47_VerifyPageTitle()[pri:0, instance:tests.EndToEndTest@6f10d5b6]" started-at="2025-11-18T18:50:27 GMT+07:00" name="TC47_VerifyPageTitle" description="TC-47: Kiểm tra Tiêu đề trang web (Page Title)" finished-at="2025-11-18T18:50:29 GMT+07:00" duration-ms="2339" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC47_VerifyPageTitle -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.EndToEndTest@6f10d5b6]" started-at="2025-11-18T18:50:29 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:50:29 GMT+07:00" duration-ms="221" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.EndToEndTest@6f10d5b6]" started-at="2025-11-18T18:50:29 GMT+07:00" name="setup" finished-at="2025-11-18T18:50:30 GMT+07:00" duration-ms="990" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC48_VerifyCurrentURL()[pri:0, instance:tests.EndToEndTest@6f10d5b6]" started-at="2025-11-18T18:50:30 GMT+07:00" name="TC48_VerifyCurrentURL" description="TC-48: Kiểm tra URL hiện tại" finished-at="2025-11-18T18:50:33 GMT+07:00" duration-ms="2175" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC48_VerifyCurrentURL -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.EndToEndTest@6f10d5b6]" started-at="2025-11-18T18:50:33 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:50:33 GMT+07:00" duration-ms="243" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.EndToEndTest@6f10d5b6]" started-at="2025-11-18T18:50:33 GMT+07:00" name="setup" finished-at="2025-11-18T18:50:34 GMT+07:00" duration-ms="821" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC49_ClickLogoToHome()[pri:0, instance:tests.EndToEndTest@6f10d5b6]" started-at="2025-11-18T18:50:34 GMT+07:00" name="TC49_ClickLogoToHome" description="TC-49: Click Logo để quay về trang chủ" finished-at="2025-11-18T18:50:38 GMT+07:00" duration-ms="4109" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC49_ClickLogoToHome -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.EndToEndTest@6f10d5b6]" started-at="2025-11-18T18:50:38 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:50:38 GMT+07:00" duration-ms="290" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.EndToEndTest@6f10d5b6]" started-at="2025-11-18T18:50:38 GMT+07:00" name="setup" finished-at="2025-11-18T18:50:39 GMT+07:00" duration-ms="917" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC50_VerifyNavigationBar()[pri:0, instance:tests.EndToEndTest@6f10d5b6]" started-at="2025-11-18T18:50:39 GMT+07:00" name="TC50_VerifyNavigationBar" description="TC-50: Kiểm tra sự tồn tại của thanh Menu chính" finished-at="2025-11-18T18:50:41 GMT+07:00" duration-ms="2326" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC50_VerifyNavigationBar -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.EndToEndTest@6f10d5b6]" started-at="2025-11-18T18:50:41 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:50:42 GMT+07:00" duration-ms="326" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- tests.EndToEndTest -->
-      <class name="tests.CartManagementTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.CartManagementTest@7ae0a9ec]" started-at="2025-11-18T18:48:29 GMT+07:00" name="setup" finished-at="2025-11-18T18:48:30 GMT+07:00" duration-ms="1020" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC31_DeleteFromCart()[pri:0, instance:tests.CartManagementTest@7ae0a9ec]" started-at="2025-11-18T18:48:30 GMT+07:00" name="TC31_DeleteFromCart" description="TC-31: Xóa sản phẩm khỏi giỏ hàng" finished-at="2025-11-18T18:48:51 GMT+07:00" duration-ms="21041" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC31_DeleteFromCart -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CartManagementTest@7ae0a9ec]" started-at="2025-11-18T18:48:51 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:48:51 GMT+07:00" duration-ms="335" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.CartManagementTest@7ae0a9ec]" started-at="2025-11-18T18:48:51 GMT+07:00" name="setup" finished-at="2025-11-18T18:48:52 GMT+07:00" duration-ms="925" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC32_CheckTotalPrice()[pri:0, instance:tests.CartManagementTest@7ae0a9ec]" started-at="2025-11-18T18:48:52 GMT+07:00" name="TC32_CheckTotalPrice" description="TC-32: Kiểm tra Tổng tiền (Total Price) hiển thị" finished-at="2025-11-18T18:49:00 GMT+07:00" duration-ms="8096" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC32_CheckTotalPrice -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CartManagementTest@7ae0a9ec]" started-at="2025-11-18T18:49:00 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:49:01 GMT+07:00" duration-ms="512" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.CartManagementTest@7ae0a9ec]" started-at="2025-11-18T18:49:01 GMT+07:00" name="setup" finished-at="2025-11-18T18:49:02 GMT+07:00" duration-ms="920" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC33_AddMultipleItems()[pri:0, instance:tests.CartManagementTest@7ae0a9ec]" started-at="2025-11-18T18:49:02 GMT+07:00" name="TC33_AddMultipleItems" description="TC-33: Thêm nhiều sản phẩm vào giỏ" finished-at="2025-11-18T18:49:21 GMT+07:00" duration-ms="19151" status="FAIL">
+        <test-method signature="TC05_RegisterFail_ExistingEmail()[pri:0, instance:tests.AuthTest@14028087]" started-at="2025-12-06T23:54:18 GMT+07:00" name="TC05_RegisterFail_ExistingEmail" description="TC05: Đăng ký thất bại - Email đã tồn tại" finished-at="2025-12-06T23:54:22 GMT+07:00" duration-ms="3190" status="FAIL">
           <exception class="java.lang.AssertionError">
             <message>
-              <![CDATA[expected [true] but found [false]]]>
+              <![CDATA[Lẽ ra không được chuyển trang! expected [true] but found [false]]]>
             </message>
             <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: expected [true] but found [false]
+              <![CDATA[java.lang.AssertionError: Lẽ ra không được chuyển trang! expected [true] but found [false]
 at org.testng.Assert.fail(Assert.java:111)
 at org.testng.Assert.failNotEquals(Assert.java:1578)
 at org.testng.Assert.assertTrue(Assert.java:57)
-at org.testng.Assert.assertTrue(Assert.java:67)
-at tests.CartManagementTest.TC33_AddMultipleItems(CartManagementTest.java:63)
+at tests.AuthTest.TC05_RegisterFail_ExistingEmail(AuthTest.java:41)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
 at java.base/java.lang.reflect.Method.invoke(Method.java:565)
 at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
@@ -464,328 +192,50 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- TC33_AddMultipleItems -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CartManagementTest@7ae0a9ec]" started-at="2025-11-18T18:49:21 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:49:21 GMT+07:00" duration-ms="284" status="PASS">
+        </test-method> <!-- TC05_RegisterFail_ExistingEmail -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AuthTest@14028087]" started-at="2025-12-06T23:54:22 GMT+07:00" name="tearDown" finished-at="2025-12-06T23:54:22 GMT+07:00" duration-ms="171" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.CartManagementTest@7ae0a9ec]" started-at="2025-11-18T18:49:21 GMT+07:00" name="setup" finished-at="2025-11-18T18:49:22 GMT+07:00" duration-ms="878" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.AuthTest@14028087]" started-at="2025-12-06T23:54:22 GMT+07:00" name="setup" finished-at="2025-12-06T23:54:27 GMT+07:00" duration-ms="5726" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="TC34_CheckEmptyCart()[pri:0, instance:tests.CartManagementTest@7ae0a9ec]" started-at="2025-11-18T18:49:22 GMT+07:00" name="TC34_CheckEmptyCart" description="TC-34: Kiểm tra giỏ hàng trống khi chưa mua gì" finished-at="2025-11-18T18:49:26 GMT+07:00" duration-ms="4498" status="FAIL">
-          <exception class="java.lang.AssertionError">
-            <message>
-              <![CDATA[expected [false] but found [true]]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: expected [false] but found [true]
-at org.testng.Assert.fail(Assert.java:111)
-at org.testng.Assert.failNotEquals(Assert.java:1578)
-at org.testng.Assert.assertFalse(Assert.java:79)
-at org.testng.Assert.assertFalse(Assert.java:89)
-at tests.CartManagementTest.TC34_CheckEmptyCart(CartManagementTest.java:72)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-at org.testng.TestRunner.privateRun(TestRunner.java:819)
-at org.testng.TestRunner.run(TestRunner.java:619)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-at org.testng.TestNG.runSuites(TestNG.java:1134)
-at org.testng.TestNG.run(TestNG.java:1101)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.AssertionError -->
+        <test-method signature="TC06_LoginFail_EmptyEmail()[pri:0, instance:tests.AuthTest@14028087]" started-at="2025-12-06T23:54:27 GMT+07:00" name="TC06_LoginFail_EmptyEmail" description="TC06: Login với Email để trống" finished-at="2025-12-06T23:54:39 GMT+07:00" duration-ms="11754" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- TC34_CheckEmptyCart -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CartManagementTest@7ae0a9ec]" started-at="2025-11-18T18:49:26 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:49:27 GMT+07:00" duration-ms="228" status="PASS">
+        </test-method> <!-- TC06_LoginFail_EmptyEmail -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AuthTest@14028087]" started-at="2025-12-06T23:54:39 GMT+07:00" name="tearDown" finished-at="2025-12-06T23:54:39 GMT+07:00" duration-ms="216" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.CartManagementTest@7ae0a9ec]" started-at="2025-11-18T18:49:27 GMT+07:00" name="setup" finished-at="2025-11-18T18:49:28 GMT+07:00" duration-ms="940" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.AuthTest@14028087]" started-at="2025-12-06T23:54:39 GMT+07:00" name="setup" finished-at="2025-12-06T23:54:46 GMT+07:00" duration-ms="6390" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="TC35_CheckPlaceOrderButton()[pri:0, instance:tests.CartManagementTest@7ae0a9ec]" started-at="2025-11-18T18:49:28 GMT+07:00" name="TC35_CheckPlaceOrderButton" description="TC-35: Kiểm tra nút Place Order hiển thị" finished-at="2025-11-18T18:49:31 GMT+07:00" duration-ms="3103" status="PASS">
+        <test-method signature="TC07_LoginFail_EmptyPassword()[pri:0, instance:tests.AuthTest@14028087]" started-at="2025-12-06T23:54:46 GMT+07:00" name="TC07_LoginFail_EmptyPassword" description="TC07: Login với Password để trống" finished-at="2025-12-06T23:54:59 GMT+07:00" duration-ms="12806" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- TC35_CheckPlaceOrderButton -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CartManagementTest@7ae0a9ec]" started-at="2025-11-18T18:49:31 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:49:31 GMT+07:00" duration-ms="248" status="PASS">
+        </test-method> <!-- TC07_LoginFail_EmptyPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AuthTest@14028087]" started-at="2025-12-06T23:54:59 GMT+07:00" name="tearDown" finished-at="2025-12-06T23:54:59 GMT+07:00" duration-ms="260" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-      </class> <!-- tests.CartManagementTest -->
-      <class name="tests.CheckoutTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.CheckoutTest@305ffe9e]" started-at="2025-11-18T18:46:38 GMT+07:00" name="setup" finished-at="2025-11-18T18:46:39 GMT+07:00" duration-ms="1044" status="PASS">
+      </class> <!-- tests.AuthTest -->
+      <class name="tests.RegisterTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.RegisterTest@5386659f]" started-at="2025-12-06T23:53:12 GMT+07:00" name="setup" finished-at="2025-12-06T23:53:17 GMT+07:00" duration-ms="5282" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="TC17_CheckoutSuccess()[pri:0, instance:tests.CheckoutTest@305ffe9e]" started-at="2025-11-18T18:46:39 GMT+07:00" name="TC17_CheckoutSuccess" description="TC-17: Thanh toán thành công (Happy Path)" finished-at="2025-11-18T18:46:57 GMT+07:00" duration-ms="18021" status="PASS">
+        <test-method signature="TC02_RegisterAndLogin()[pri:0, instance:tests.RegisterTest@5386659f]" started-at="2025-12-06T23:53:17 GMT+07:00" name="TC02_RegisterAndLogin" description="TC02: Đăng ký tài khoản mới và Đăng nhập lại" finished-at="2025-12-06T23:53:34 GMT+07:00" duration-ms="16593" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- TC17_CheckoutSuccess -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CheckoutTest@305ffe9e]" started-at="2025-11-18T18:46:57 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:46:57 GMT+07:00" duration-ms="243" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.CheckoutTest@305ffe9e]" started-at="2025-11-18T18:46:57 GMT+07:00" name="setup" finished-at="2025-11-18T18:46:58 GMT+07:00" duration-ms="987" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC18_CheckoutFail_EmptyName()[pri:0, instance:tests.CheckoutTest@305ffe9e]" started-at="2025-11-18T18:46:58 GMT+07:00" name="TC18_CheckoutFail_EmptyName" description="TC-18: Thanh toán thất bại - Bỏ trống Tên (Check Alert)" finished-at="2025-11-18T18:47:06 GMT+07:00" duration-ms="7972" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC18_CheckoutFail_EmptyName -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CheckoutTest@305ffe9e]" started-at="2025-11-18T18:47:06 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:47:06 GMT+07:00" duration-ms="292" status="PASS">
+        </test-method> <!-- TC02_RegisterAndLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.RegisterTest@5386659f]" started-at="2025-12-06T23:53:34 GMT+07:00" name="tearDown" finished-at="2025-12-06T23:53:34 GMT+07:00" duration-ms="211" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.CheckoutTest@305ffe9e]" started-at="2025-11-18T18:47:06 GMT+07:00" name="setup" finished-at="2025-11-18T18:47:07 GMT+07:00" duration-ms="905" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC19_CheckoutFail_EmptyCard()[pri:0, instance:tests.CheckoutTest@305ffe9e]" started-at="2025-11-18T18:47:07 GMT+07:00" name="TC19_CheckoutFail_EmptyCard" description="TC-19: Thanh toán thất bại - Bỏ trống Thẻ tín dụng (Check Alert)" finished-at="2025-11-18T18:47:15 GMT+07:00" duration-ms="8077" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC19_CheckoutFail_EmptyCard -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CheckoutTest@305ffe9e]" started-at="2025-11-18T18:47:15 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:47:15 GMT+07:00" duration-ms="239" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.CheckoutTest@305ffe9e]" started-at="2025-11-18T18:47:15 GMT+07:00" name="setup" finished-at="2025-11-18T18:47:16 GMT+07:00" duration-ms="872" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC20_Checkout_MultipleProducts()[pri:0, instance:tests.CheckoutTest@305ffe9e]" started-at="2025-11-18T18:47:16 GMT+07:00" name="TC20_Checkout_MultipleProducts" description="TC-20: Mua 2 sản phẩm cùng lúc" finished-at="2025-11-18T18:47:26 GMT+07:00" duration-ms="10095" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC20_Checkout_MultipleProducts -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CheckoutTest@305ffe9e]" started-at="2025-11-18T18:47:26 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:47:27 GMT+07:00" duration-ms="274" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- tests.CheckoutTest -->
-      <class name="tests.ProductDetailTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductDetailTest@1972e513]" started-at="2025-11-18T18:47:58 GMT+07:00" name="setup" finished-at="2025-11-18T18:48:00 GMT+07:00" duration-ms="1148" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC26_VerifyProductName()[pri:0, instance:tests.ProductDetailTest@1972e513]" started-at="2025-11-18T18:48:00 GMT+07:00" name="TC26_VerifyProductName" description="TC-26: Kiểm tra Tên sản phẩm hiển thị đúng" finished-at="2025-11-18T18:48:04 GMT+07:00" duration-ms="4666" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC26_VerifyProductName -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ProductDetailTest@1972e513]" started-at="2025-11-18T18:48:04 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:48:04 GMT+07:00" duration-ms="218" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductDetailTest@1972e513]" started-at="2025-11-18T18:48:04 GMT+07:00" name="setup" finished-at="2025-11-18T18:48:06 GMT+07:00" duration-ms="1018" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC27_VerifyProductPrice()[pri:0, instance:tests.ProductDetailTest@1972e513]" started-at="2025-11-18T18:48:06 GMT+07:00" name="TC27_VerifyProductPrice" description="TC-27: Kiểm tra Giá sản phẩm hiển thị đúng" finished-at="2025-11-18T18:48:11 GMT+07:00" duration-ms="5612" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC27_VerifyProductPrice -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ProductDetailTest@1972e513]" started-at="2025-11-18T18:48:11 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:48:11 GMT+07:00" duration-ms="253" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductDetailTest@1972e513]" started-at="2025-11-18T18:48:11 GMT+07:00" name="setup" finished-at="2025-11-18T18:48:12 GMT+07:00" duration-ms="1033" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC28_VerifyProductDescription()[pri:0, instance:tests.ProductDetailTest@1972e513]" started-at="2025-11-18T18:48:12 GMT+07:00" name="TC28_VerifyProductDescription" description="TC-28: Kiểm tra Mô tả sản phẩm có hiển thị" finished-at="2025-11-18T18:48:16 GMT+07:00" duration-ms="3914" status="FAIL">
-          <exception class="java.lang.AssertionError">
-            <message>
-              <![CDATA[Mô tả sản phẩm bị ẩn! expected [true] but found [false]]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: Mô tả sản phẩm bị ẩn! expected [true] but found [false]
-at org.testng.Assert.fail(Assert.java:111)
-at org.testng.Assert.failNotEquals(Assert.java:1578)
-at org.testng.Assert.assertTrue(Assert.java:57)
-at tests.ProductDetailTest.TC28_VerifyProductDescription(ProductDetailTest.java:42)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-at org.testng.TestRunner.privateRun(TestRunner.java:819)
-at org.testng.TestRunner.run(TestRunner.java:619)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-at org.testng.TestNG.runSuites(TestNG.java:1134)
-at org.testng.TestNG.run(TestNG.java:1101)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.AssertionError -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC28_VerifyProductDescription -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ProductDetailTest@1972e513]" started-at="2025-11-18T18:48:16 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:48:17 GMT+07:00" duration-ms="269" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductDetailTest@1972e513]" started-at="2025-11-18T18:48:17 GMT+07:00" name="setup" finished-at="2025-11-18T18:48:18 GMT+07:00" duration-ms="1057" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC29_VerifyProductImage()[pri:0, instance:tests.ProductDetailTest@1972e513]" started-at="2025-11-18T18:48:18 GMT+07:00" name="TC29_VerifyProductImage" description="TC-29: Kiểm tra Hình ảnh sản phẩm có hiển thị" finished-at="2025-11-18T18:48:21 GMT+07:00" duration-ms="3418" status="FAIL">
-          <exception class="java.lang.AssertionError">
-            <message>
-              <![CDATA[Ảnh sản phẩm bị lỗi! expected [true] but found [false]]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: Ảnh sản phẩm bị lỗi! expected [true] but found [false]
-at org.testng.Assert.fail(Assert.java:111)
-at org.testng.Assert.failNotEquals(Assert.java:1578)
-at org.testng.Assert.assertTrue(Assert.java:57)
-at tests.ProductDetailTest.TC29_VerifyProductImage(ProductDetailTest.java:52)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-at org.testng.TestRunner.privateRun(TestRunner.java:819)
-at org.testng.TestRunner.run(TestRunner.java:619)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-at org.testng.TestNG.runSuites(TestNG.java:1134)
-at org.testng.TestNG.run(TestNG.java:1101)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.AssertionError -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC29_VerifyProductImage -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ProductDetailTest@1972e513]" started-at="2025-11-18T18:48:21 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:48:21 GMT+07:00" duration-ms="176" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductDetailTest@1972e513]" started-at="2025-11-18T18:48:21 GMT+07:00" name="setup" finished-at="2025-11-18T18:48:22 GMT+07:00" duration-ms="1187" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC30_VerifyAddToCartButton()[pri:0, instance:tests.ProductDetailTest@1972e513]" started-at="2025-11-18T18:48:22 GMT+07:00" name="TC30_VerifyAddToCartButton" description="TC-30: Kiểm tra sự tồn tại của nút Add to cart" finished-at="2025-11-18T18:48:28 GMT+07:00" duration-ms="5959" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC30_VerifyAddToCartButton -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ProductDetailTest@1972e513]" started-at="2025-11-18T18:48:28 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:48:29 GMT+07:00" duration-ms="280" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- tests.ProductDetailTest -->
-      <class name="tests.NavigationTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.NavigationTest@302c971f]" started-at="2025-11-18T18:47:27 GMT+07:00" name="setup" finished-at="2025-11-18T18:47:28 GMT+07:00" duration-ms="953" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC21_FilterPhones()[pri:0, instance:tests.NavigationTest@302c971f]" started-at="2025-11-18T18:47:28 GMT+07:00" name="TC21_FilterPhones" description="TC-21: Kiểm tra lọc danh mục Phones" finished-at="2025-11-18T18:47:33 GMT+07:00" duration-ms="5569" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC21_FilterPhones -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.NavigationTest@302c971f]" started-at="2025-11-18T18:47:33 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:47:33 GMT+07:00" duration-ms="224" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.NavigationTest@302c971f]" started-at="2025-11-18T18:47:33 GMT+07:00" name="setup" finished-at="2025-11-18T18:47:34 GMT+07:00" duration-ms="968" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC22_FilterLaptops()[pri:0, instance:tests.NavigationTest@302c971f]" started-at="2025-11-18T18:47:34 GMT+07:00" name="TC22_FilterLaptops" description="TC-22: Kiểm tra lọc danh mục Laptops" finished-at="2025-11-18T18:47:40 GMT+07:00" duration-ms="5231" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC22_FilterLaptops -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.NavigationTest@302c971f]" started-at="2025-11-18T18:47:40 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:47:40 GMT+07:00" duration-ms="207" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.NavigationTest@302c971f]" started-at="2025-11-18T18:47:40 GMT+07:00" name="setup" finished-at="2025-11-18T18:47:41 GMT+07:00" duration-ms="854" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC23_FilterMonitors()[pri:0, instance:tests.NavigationTest@302c971f]" started-at="2025-11-18T18:47:41 GMT+07:00" name="TC23_FilterMonitors" description="TC-23: Kiểm tra lọc danh mục Monitors" finished-at="2025-11-18T18:47:46 GMT+07:00" duration-ms="5609" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC23_FilterMonitors -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.NavigationTest@302c971f]" started-at="2025-11-18T18:47:46 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:47:47 GMT+07:00" duration-ms="193" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.NavigationTest@302c971f]" started-at="2025-11-18T18:47:47 GMT+07:00" name="setup" finished-at="2025-11-18T18:47:48 GMT+07:00" duration-ms="1022" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC24_AboutUsFunctionality()[pri:0, instance:tests.NavigationTest@302c971f]" started-at="2025-11-18T18:47:48 GMT+07:00" name="TC24_AboutUsFunctionality" description="TC-24: Kiểm tra mở/đóng About Us" finished-at="2025-11-18T18:47:51 GMT+07:00" duration-ms="3557" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC24_AboutUsFunctionality -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.NavigationTest@302c971f]" started-at="2025-11-18T18:47:51 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:47:51 GMT+07:00" duration-ms="184" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.NavigationTest@302c971f]" started-at="2025-11-18T18:47:51 GMT+07:00" name="setup" finished-at="2025-11-18T18:47:52 GMT+07:00" duration-ms="1002" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC25_LogoutFunctionality()[pri:0, instance:tests.NavigationTest@302c971f]" started-at="2025-11-18T18:47:52 GMT+07:00" name="TC25_LogoutFunctionality" description="TC-25: Kiểm tra chức năng Đăng xuất (Logout)" finished-at="2025-11-18T18:47:58 GMT+07:00" duration-ms="5986" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC25_LogoutFunctionality -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.NavigationTest@302c971f]" started-at="2025-11-18T18:47:58 GMT+07:00" name="tearDown" finished-at="2025-11-18T18:47:58 GMT+07:00" duration-ms="188" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- tests.NavigationTest -->
+      </class> <!-- tests.RegisterTest -->
     </test> <!-- Full Regression Test -->
   </suite> <!-- DemoBlaze Test Suite -->
 </testng-results>

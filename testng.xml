@@ -7,19 +7,10 @@
 
     <test name="Full Regression Test">
         <classes>
-            <class name="tests.CartTest"/>
-            <class name="tests.SignUpTest"/>
-            <class name="tests.LoginTest"/>
-            <class name="tests.ContactTest"/>
-            
-            <class name="tests.CheckoutTest"/>
-            <class name="tests.NavigationTest"/>
-            <class name="tests.ProductDetailTest"/>
-            
-            <class name="tests.CartManagementTest"/>
-            <class name="tests.HomeFeaturesTest"/>
-            <class name="tests.FooterTest"/>
-            <class name="tests.EndToEndTest"/>
+         <class name="tests.LoginTest"/>
+<class name="tests.RegisterTest"/>
+<class name="tests.AuthTest"/>
+<class name="tests.GeneralTest"/>
         </classes>
     </test>
 </suite>
