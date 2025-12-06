@@ -6,13 +6,15 @@
   </listeners>
   <test thread-count="5" name="Full Regression Test(failed)">
     <classes>
-      <class name="tests.AuthTest">
+      <class name="tests.ProductCartTest">
         <methods>
           <include name="setup"/>
           <include name="tearDown"/>
-          <include name="TC05_RegisterFail_ExistingEmail"/>
+          <include name="TC30_AddContinue"/>
+          <include name="TC20_RemoveFromCart"/>
+          <include name="TC19_AddToCart_Home"/>
         </methods>
-      </class> <!-- tests.AuthTest -->
+      </class> <!-- tests.ProductCartTest -->
       <class name="tests.LoginTest">
         <methods>
           <include name="setup"/>

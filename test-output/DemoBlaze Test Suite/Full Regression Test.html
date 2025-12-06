@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Full Regression Test</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>10/2/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>12/4/0</td>
 </tr><tr>
-<td>Started on:</td><td>Sat Dec 06 23:52:53 GMT+07:00 2025</td>
+<td>Started on:</td><td>Sun Dec 07 00:25:11 GMT+07:00 2025</td>
 </tr>
-<tr><td>Total time:</td><td>175 seconds (175401 ms)</td>
+<tr><td>Total time:</td><td>193 seconds (193484 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -76,12 +76,88 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
+<td title='tests.ProductCartTest.TC19_AddToCart_Home()'><b>TC19_AddToCart_Home</b><br>Test class: tests.ProductCartTest<br>Test method: TC19: Add Product to Cart from Homepage</td>
+<td><div><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;a data-product-id=&quot;1&quot; class=&quot;btn btn-default add-to-cart&quot;&gt;...&lt;/a&gt; is not clickable at point (626, 662). Other element would receive the click: &lt;iframe id=&quot;aswift_3&quot; name=&quot;aswift_3&quot; style=&quot;min-height: auto; max-height: none; min-width: auto; max-width: none; width: 1005px !important; height: 124px !important; display: block; margin: 0px auto;&quot; sandbox=&quot;allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation&quot; width=&quot;1005&quot; height=&quot;124&quot; frameborder=&quot;0&quot; marginwidth=&quot;0&quot; marginheight=&quot;0&quot; vspace=&quot;0&quot; hspace=&quot;0&quot; allowtransparency=&quot;true&quot; scrolling=&quot;no&quot; allow=&quot;attribution-reporting; run-ad-auction&quot; src=&quot;https://googleads.g.doubleclick.net/pagead/html/r20251203/r20190131/zrt_lookup_fy2021.html#RS-0-&amp;amp;adk=1812271801&amp;amp;client=ca-pub-1677597403311019&amp;amp;fa=1&amp;amp;ifi=4&amp;amp;uci=a!4&amp;amp;btvi=2&quot; data-google-container-id=&quot;a!4&quot; tabindex=&quot;0&quot; title=&quot;Advertisement&quot; aria-label=&quot;Advertisement&quot; data-google-query-id=&quot;CIyIkuS-qZEDFUGt6QUdiSwv9A&quot; data-load-complete=&quot;true&quot;&gt;&lt;/iframe&gt;
+  (Session info: chrome=142.0.7444.176)
+Build info: version: &apos;4.21.0&apos;, revision: &apos;79ed462ef4&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [20464adb1f511fb37c755e2178a797f0, clickElement {id=f.8A1BC9F7AC91E5094318250B8509013E.d.5233D541AE55028CD72176DB77A93E3A.e.33}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\ynhat\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60133}, goog:processID: 18196, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60133/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (20464adb1f511fb37c755e2178a797f0)] -&gt; xpath: (//a[contains(@class,&apos;add-to-cart&apos;)])[1]]
+Session ID: 20464adb1f511fb37c755e2178a797f0
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at pages.CartPage.addFirstProductToCart(CartPage.java:35)
+	at tests.ProductCartTest.TC19_AddToCart_Home(ProductCartTest.java:38)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace753692748", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace753692748'><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;a data-product-id=&quot;1&quot; class=&quot;btn btn-default add-to-cart&quot;&gt;...&lt;/a&gt; is not clickable at point (626, 662). Other element would receive the click: &lt;iframe id=&quot;aswift_3&quot; name=&quot;aswift_3&quot; style=&quot;min-height: auto; max-height: none; min-width: auto; max-width: none; width: 1005px !important; height: 124px !important; display: block; margin: 0px auto;&quot; sandbox=&quot;allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation&quot; width=&quot;1005&quot; height=&quot;124&quot; frameborder=&quot;0&quot; marginwidth=&quot;0&quot; marginheight=&quot;0&quot; vspace=&quot;0&quot; hspace=&quot;0&quot; allowtransparency=&quot;true&quot; scrolling=&quot;no&quot; allow=&quot;attribution-reporting; run-ad-auction&quot; src=&quot;https://googleads.g.doubleclick.net/pagead/html/r20251203/r20190131/zrt_lookup_fy2021.html#RS-0-&amp;amp;adk=1812271801&amp;amp;client=ca-pub-1677597403311019&amp;amp;fa=1&amp;amp;ifi=4&amp;amp;uci=a!4&amp;amp;btvi=2&quot; data-google-container-id=&quot;a!4&quot; tabindex=&quot;0&quot; title=&quot;Advertisement&quot; aria-label=&quot;Advertisement&quot; data-google-query-id=&quot;CIyIkuS-qZEDFUGt6QUdiSwv9A&quot; data-load-complete=&quot;true&quot;&gt;&lt;/iframe&gt;
+  (Session info: chrome=142.0.7444.176)
+Build info: version: &apos;4.21.0&apos;, revision: &apos;79ed462ef4&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [20464adb1f511fb37c755e2178a797f0, clickElement {id=f.8A1BC9F7AC91E5094318250B8509013E.d.5233D541AE55028CD72176DB77A93E3A.e.33}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\ynhat\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60133}, goog:processID: 18196, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60133/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (20464adb1f511fb37c755e2178a797f0)] -&gt; xpath: (//a[contains(@class,&apos;add-to-cart&apos;)])[1]]
+Session ID: 20464adb1f511fb37c755e2178a797f0
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at pages.CartPage.addFirstProductToCart(CartPage.java:35)
+	at tests.ProductCartTest.TC19_AddToCart_Home(ProductCartTest.java:38)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:819)
+	at org.testng.TestRunner.run(TestRunner.java:619)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+	at org.testng.TestNG.runSuites(TestNG.java:1134)
+	at org.testng.TestNG.run(TestNG.java:1101)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>1</td>
+<td>tests.ProductCartTest@cecf639</td></tr>
+<tr>
 <td title='tests.LoginTest.TC01_LoginSuccess()'><b>TC01_LoginSuccess</b><br>Test class: tests.LoginTest<br>Test method: TC01: Đăng nhập thành công trên AutomationExercise</td>
 <td><div><pre>java.lang.AssertionError: Đăng nhập thất bại! expected [true] but found [false]
 	at tests.LoginTest.TC01_LoginSuccess(LoginTest.java:22)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1913017282", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1913017282'><pre>java.lang.AssertionError: Đăng nhập thất bại! expected [true] but found [false]
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1701436909", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1701436909'><pre>java.lang.AssertionError: Đăng nhập thất bại! expected [true] but found [false]
 	at org.testng.Assert.fail(Assert.java:111)
 	at org.testng.Assert.failNotEquals(Assert.java:1578)
 	at org.testng.Assert.assertTrue(Assert.java:57)
@@ -113,19 +189,55 @@ function toggleAllBoxes() {
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 </pre></div></td>
-<td>12</td>
-<td>tests.LoginTest@4b013c76</td></tr>
+<td>14</td>
+<td>tests.LoginTest@cb0755b</td></tr>
 <tr>
-<td title='tests.AuthTest.TC05_RegisterFail_ExistingEmail()'><b>TC05_RegisterFail_ExistingEmail</b><br>Test class: tests.AuthTest<br>Test method: TC05: Đăng ký thất bại - Email đã tồn tại</td>
-<td><div><pre>java.lang.AssertionError: Lẽ ra không được chuyển trang! expected [true] but found [false]
-	at tests.AuthTest.TC05_RegisterFail_ExistingEmail(AuthTest.java:41)
+<td title='tests.ProductCartTest.TC20_RemoveFromCart()'><b>TC20_RemoveFromCart</b><br>Test class: tests.ProductCartTest<br>Test method: TC20: Remove Product from Cart</td>
+<td><div><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;a data-product-id=&quot;1&quot; class=&quot;btn btn-default add-to-cart&quot;&gt;...&lt;/a&gt; is not clickable at point (626, 662). Other element would receive the click: &lt;a data-product-id=&quot;1&quot; class=&quot;btn btn-default add-to-cart&quot;&gt;...&lt;/a&gt;
+  (Session info: chrome=142.0.7444.176)
+Build info: version: &apos;4.21.0&apos;, revision: &apos;79ed462ef4&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [105d066e238d6347ec653a5750e7c5da, clickElement {id=f.5007F2BC92C0273BA829C3B44095E345.d.3D7574F26F8690BA4FD261B685C22069.e.30}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\ynhat\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60549}, goog:processID: 11940, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60549/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (105d066e238d6347ec653a5750e7c5da)] -&gt; xpath: (//a[contains(@class,&apos;add-to-cart&apos;)])[1]]
+Session ID: 105d066e238d6347ec653a5750e7c5da
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at pages.CartPage.addFirstProductToCart(CartPage.java:35)
+	at tests.ProductCartTest.TC20_RemoveFromCart(ProductCartTest.java:46)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1710641643", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1710641643'><pre>java.lang.AssertionError: Lẽ ra không được chuyển trang! expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at tests.AuthTest.TC05_RegisterFail_ExistingEmail(AuthTest.java:41)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1170173753", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1170173753'><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;a data-product-id=&quot;1&quot; class=&quot;btn btn-default add-to-cart&quot;&gt;...&lt;/a&gt; is not clickable at point (626, 662). Other element would receive the click: &lt;a data-product-id=&quot;1&quot; class=&quot;btn btn-default add-to-cart&quot;&gt;...&lt;/a&gt;
+  (Session info: chrome=142.0.7444.176)
+Build info: version: &apos;4.21.0&apos;, revision: &apos;79ed462ef4&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [105d066e238d6347ec653a5750e7c5da, clickElement {id=f.5007F2BC92C0273BA829C3B44095E345.d.3D7574F26F8690BA4FD261B685C22069.e.30}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\ynhat\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60549}, goog:processID: 11940, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60549/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (105d066e238d6347ec653a5750e7c5da)] -&gt; xpath: (//a[contains(@class,&apos;add-to-cart&apos;)])[1]]
+Session ID: 105d066e238d6347ec653a5750e7c5da
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at pages.CartPage.addFirstProductToCart(CartPage.java:35)
+	at tests.ProductCartTest.TC20_RemoveFromCart(ProductCartTest.java:46)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
@@ -153,8 +265,84 @@ function toggleAllBoxes() {
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 </pre></div></td>
-<td>3</td>
-<td>tests.AuthTest@14028087</td></tr>
+<td>1</td>
+<td>tests.ProductCartTest@cecf639</td></tr>
+<tr>
+<td title='tests.ProductCartTest.TC30_AddContinue()'><b>TC30_AddContinue</b><br>Test class: tests.ProductCartTest<br>Test method: TC30: Add to cart and Continue Shopping</td>
+<td><div><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;a data-product-id=&quot;1&quot; class=&quot;btn btn-default add-to-cart&quot;&gt;...&lt;/a&gt; is not clickable at point (626, 662). Other element would receive the click: &lt;iframe id=&quot;aswift_8&quot; name=&quot;aswift_8&quot; style=&quot;min-height: auto; max-height: none; min-width: auto; max-width: none; width: 1005px !important; height: 124px !important; display: block; margin: 0px auto;&quot; sandbox=&quot;allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation&quot; width=&quot;1005&quot; height=&quot;124&quot; frameborder=&quot;0&quot; marginwidth=&quot;0&quot; marginheight=&quot;0&quot; vspace=&quot;0&quot; hspace=&quot;0&quot; allowtransparency=&quot;true&quot; scrolling=&quot;no&quot; allow=&quot;attribution-reporting; run-ad-auction&quot; src=&quot;https://googleads.g.doubleclick.net/pagead/html/r20251203/r20190131/zrt_lookup_fy2021.html#RS-0-&amp;amp;adk=1812271801&amp;amp;client=ca-pub-1677597403311019&amp;amp;fa=1&amp;amp;ifi=9&amp;amp;uci=a!9&amp;amp;btvi=4&quot; data-google-container-id=&quot;a!9&quot; tabindex=&quot;0&quot; title=&quot;Advertisement&quot; aria-label=&quot;Advertisement&quot; data-google-query-id=&quot;CMiSjKG_qZEDFaugrAId7aI7fw&quot;&gt;&lt;/iframe&gt;
+  (Session info: chrome=142.0.7444.176)
+Build info: version: &apos;4.21.0&apos;, revision: &apos;79ed462ef4&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [55cf6fdd4a10ad33fc1400f16109f7f5, clickElement {id=f.91133DDE58E13CBB3056072EFAF6F93C.d.992A25F468B690076E2015C3299C2B1F.e.28}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\ynhat\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65270}, goog:processID: 21404, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65270/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (55cf6fdd4a10ad33fc1400f16109f7f5)] -&gt; xpath: (//a[contains(@class,&apos;add-to-cart&apos;)])[1]]
+Session ID: 55cf6fdd4a10ad33fc1400f16109f7f5
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at pages.CartPage.addFirstProductToCart(CartPage.java:35)
+	at tests.ProductCartTest.TC30_AddContinue(ProductCartTest.java:127)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1273270490", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1273270490'><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;a data-product-id=&quot;1&quot; class=&quot;btn btn-default add-to-cart&quot;&gt;...&lt;/a&gt; is not clickable at point (626, 662). Other element would receive the click: &lt;iframe id=&quot;aswift_8&quot; name=&quot;aswift_8&quot; style=&quot;min-height: auto; max-height: none; min-width: auto; max-width: none; width: 1005px !important; height: 124px !important; display: block; margin: 0px auto;&quot; sandbox=&quot;allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation&quot; width=&quot;1005&quot; height=&quot;124&quot; frameborder=&quot;0&quot; marginwidth=&quot;0&quot; marginheight=&quot;0&quot; vspace=&quot;0&quot; hspace=&quot;0&quot; allowtransparency=&quot;true&quot; scrolling=&quot;no&quot; allow=&quot;attribution-reporting; run-ad-auction&quot; src=&quot;https://googleads.g.doubleclick.net/pagead/html/r20251203/r20190131/zrt_lookup_fy2021.html#RS-0-&amp;amp;adk=1812271801&amp;amp;client=ca-pub-1677597403311019&amp;amp;fa=1&amp;amp;ifi=9&amp;amp;uci=a!9&amp;amp;btvi=4&quot; data-google-container-id=&quot;a!9&quot; tabindex=&quot;0&quot; title=&quot;Advertisement&quot; aria-label=&quot;Advertisement&quot; data-google-query-id=&quot;CMiSjKG_qZEDFaugrAId7aI7fw&quot;&gt;&lt;/iframe&gt;
+  (Session info: chrome=142.0.7444.176)
+Build info: version: &apos;4.21.0&apos;, revision: &apos;79ed462ef4&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [55cf6fdd4a10ad33fc1400f16109f7f5, clickElement {id=f.91133DDE58E13CBB3056072EFAF6F93C.d.992A25F468B690076E2015C3299C2B1F.e.28}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\ynhat\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65270}, goog:processID: 21404, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65270/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (55cf6fdd4a10ad33fc1400f16109f7f5)] -&gt; xpath: (//a[contains(@class,&apos;add-to-cart&apos;)])[1]]
+Session ID: 55cf6fdd4a10ad33fc1400f16109f7f5
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at pages.CartPage.addFirstProductToCart(CartPage.java:35)
+	at tests.ProductCartTest.TC30_AddContinue(ProductCartTest.java:127)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:819)
+	at org.testng.TestRunner.run(TestRunner.java:619)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+	at org.testng.TestNG.runSuites(TestNG.java:1134)
+	at org.testng.TestNG.run(TestNG.java:1101)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>1</td>
+<td>tests.ProductCartTest@cecf639</td></tr>
 </table><p>
 <table width='100%' border='1' class='invocation-passed'>
 <tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
@@ -165,55 +353,65 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='tests.AuthTest.TC04_LoginFail_IncorrectPassword()'><b>TC04_LoginFail_IncorrectPassword</b><br>Test class: tests.AuthTest<br>Test method: TC04: Login thất bại - Sai Password</td>
+<td title='tests.ProductCartTest.TC21_WriteReview()'><b>TC21_WriteReview</b><br>Test class: tests.ProductCartTest<br>Test method: TC21: Write Review Success</td>
 <td></td>
-<td>12</td>
-<td>tests.AuthTest@14028087</td></tr>
+<td>5</td>
+<td>tests.ProductCartTest@cecf639</td></tr>
 <tr>
-<td title='tests.AuthTest.TC07_LoginFail_EmptyPassword()'><b>TC07_LoginFail_EmptyPassword</b><br>Test class: tests.AuthTest<br>Test method: TC07: Login với Password để trống</td>
+<td title='tests.ProductCartTest.TC18_ViewProductDetails()'><b>TC18_ViewProductDetails</b><br>Test class: tests.ProductCartTest<br>Test method: TC18: View Product Details</td>
 <td></td>
-<td>12</td>
-<td>tests.AuthTest@14028087</td></tr>
+<td>6</td>
+<td>tests.ProductCartTest@cecf639</td></tr>
 <tr>
-<td title='tests.AuthTest.TC03_LoginFail_IncorrectEmail()'><b>TC03_LoginFail_IncorrectEmail</b><br>Test class: tests.AuthTest<br>Test method: TC03: Login thất bại - Sai Email</td>
+<td title='tests.ProductCartTest.TC23_CartMenu()'><b>TC23_CartMenu</b><br>Test class: tests.ProductCartTest<br>Test method: TC23: Verify Cart Menu Clickable</td>
 <td></td>
-<td>14</td>
-<td>tests.AuthTest@14028087</td></tr>
+<td>1</td>
+<td>tests.ProductCartTest@cecf639</td></tr>
 <tr>
-<td title='tests.AuthTest.TC06_LoginFail_EmptyEmail()'><b>TC06_LoginFail_EmptyEmail</b><br>Test class: tests.AuthTest<br>Test method: TC06: Login với Email để trống</td>
-<td></td>
-<td>11</td>
-<td>tests.AuthTest@14028087</td></tr>
-<tr>
-<td title='tests.GeneralTest.TC12_VerifyLogo()'><b>TC12_VerifyLogo</b><br>Test class: tests.GeneralTest<br>Test method: TC12: Kiểm tra Logo trang web</td>
+<td title='tests.ProductCartTest.TC26_ScrollUp()'><b>TC26_ScrollUp</b><br>Test class: tests.ProductCartTest<br>Test method: TC26: Verify Scroll Up Button</td>
 <td></td>
 <td>0</td>
-<td>tests.GeneralTest@cecf639</td></tr>
+<td>tests.ProductCartTest@cecf639</td></tr>
 <tr>
-<td title='tests.RegisterTest.TC02_RegisterAndLogin()'><b>TC02_RegisterAndLogin</b><br>Test class: tests.RegisterTest<br>Test method: TC02: Đăng ký tài khoản mới và Đăng nhập lại</td>
+<td title='tests.ProductCartTest.TC28_ReviewFail_NoName()'><b>TC28_ReviewFail_NoName</b><br>Test class: tests.ProductCartTest<br>Test method: TC28: Review Fail (Missing Name)</td>
 <td></td>
-<td>16</td>
-<td>tests.RegisterTest@5386659f</td></tr>
+<td>17</td>
+<td>tests.ProductCartTest@cecf639</td></tr>
 <tr>
-<td title='tests.GeneralTest.TC08_ContactUs()'><b>TC08_ContactUs</b><br>Test class: tests.GeneralTest<br>Test method: TC08: Gửi liên hệ (Contact Us)</td>
+<td title='tests.ProductCartTest.TC24_CategoryTitle()'><b>TC24_CategoryTitle</b><br>Test class: tests.ProductCartTest<br>Test method: TC24: Verify Category Title</td>
+<td></td>
+<td>0</td>
+<td>tests.ProductCartTest@cecf639</td></tr>
+<tr>
+<td title='tests.ProductCartTest.TC17_SearchProduct()'><b>TC17_SearchProduct</b><br>Test class: tests.ProductCartTest<br>Test method: TC17: Search Product (Happy Path)</td>
 <td></td>
 <td>4</td>
-<td>tests.GeneralTest@cecf639</td></tr>
+<td>tests.ProductCartTest@cecf639</td></tr>
 <tr>
-<td title='tests.GeneralTest.TC11_VerifyTestCasesPage()'><b>TC11_VerifyTestCasesPage</b><br>Test class: tests.GeneralTest<br>Test method: TC11: Kiểm tra trang Test Cases</td>
+<td title='tests.ProductCartTest.TC16_VerifyProductsPage()'><b>TC16_VerifyProductsPage</b><br>Test class: tests.ProductCartTest<br>Test method: TC16: Verify All Products page</td>
 <td></td>
-<td>1</td>
-<td>tests.GeneralTest@cecf639</td></tr>
+<td>4</td>
+<td>tests.ProductCartTest@cecf639</td></tr>
 <tr>
-<td title='tests.GeneralTest.TC10_Subscription_CartPage()'><b>TC10_Subscription_CartPage</b><br>Test class: tests.GeneralTest<br>Test method: TC10: Đăng ký nhận tin (Subscription) tại Cart Page</td>
+<td title='tests.ProductCartTest.TC22_SearchEmpty()'><b>TC22_SearchEmpty</b><br>Test class: tests.ProductCartTest<br>Test method: TC22: Search Product (Empty Keyword)</td>
 <td></td>
-<td>1</td>
-<td>tests.GeneralTest@cecf639</td></tr>
+<td>6</td>
+<td>tests.ProductCartTest@cecf639</td></tr>
 <tr>
-<td title='tests.GeneralTest.TC09_Subscription_HomePage()'><b>TC09_Subscription_HomePage</b><br>Test class: tests.GeneralTest<br>Test method: TC09: Đăng ký nhận tin (Subscription) tại Homepage</td>
+<td title='tests.ProductCartTest.TC29_ReviewFail_NoEmail()'><b>TC29_ReviewFail_NoEmail</b><br>Test class: tests.ProductCartTest<br>Test method: TC29: Review Fail (Missing Email)</td>
+<td></td>
+<td>14</td>
+<td>tests.ProductCartTest@cecf639</td></tr>
+<tr>
+<td title='tests.ProductCartTest.TC25_BrandsTitle()'><b>TC25_BrandsTitle</b><br>Test class: tests.ProductCartTest<br>Test method: TC25: Verify Brands Title</td>
 <td></td>
 <td>0</td>
-<td>tests.GeneralTest@cecf639</td></tr>
+<td>tests.ProductCartTest@cecf639</td></tr>
+<tr>
+<td title='tests.ProductCartTest.TC27_FooterWidget()'><b>TC27_FooterWidget</b><br>Test class: tests.ProductCartTest<br>Test method: TC27: Verify Footer Widget</td>
+<td></td>
+<td>0</td>
+<td>tests.ProductCartTest@cecf639</td></tr>
 </table><p>
 </body>
 </html>

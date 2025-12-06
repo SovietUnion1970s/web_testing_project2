@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="12" passed="10" failed="2" skipped="0">
+<testng-results ignored="0" total="16" passed="12" failed="4" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-12-06T23:52:53 GMT+07:00" name="DemoBlaze Test Suite" finished-at="2025-12-06T23:55:48 GMT+07:00" duration-ms="175401">
+  <suite started-at="2025-12-07T00:25:11 GMT+07:00" name="DemoBlaze Test Suite" finished-at="2025-12-07T00:28:24 GMT+07:00" duration-ms="193484">
     <groups>
     </groups>
-    <test started-at="2025-12-06T23:52:53 GMT+07:00" name="Full Regression Test" finished-at="2025-12-06T23:55:48 GMT+07:00" duration-ms="175401">
+    <test started-at="2025-12-07T00:25:11 GMT+07:00" name="Full Regression Test" finished-at="2025-12-07T00:28:24 GMT+07:00" duration-ms="193484">
       <class name="tests.LoginTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@4b013c76]" started-at="2025-12-06T23:52:53 GMT+07:00" name="setup" finished-at="2025-12-06T23:52:59 GMT+07:00" duration-ms="6371" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@cb0755b]" started-at="2025-12-07T00:25:11 GMT+07:00" name="setup" finished-at="2025-12-07T00:25:18 GMT+07:00" duration-ms="7405" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="TC01_LoginSuccess()[pri:0, instance:tests.LoginTest@4b013c76]" started-at="2025-12-06T23:52:59 GMT+07:00" name="TC01_LoginSuccess" description="TC01: Đăng nhập thành công trên AutomationExercise" finished-at="2025-12-06T23:53:12 GMT+07:00" duration-ms="12470" status="FAIL">
+        <test-method signature="TC01_LoginSuccess()[pri:0, instance:tests.LoginTest@cb0755b]" started-at="2025-12-07T00:25:18 GMT+07:00" name="TC01_LoginSuccess" description="TC01: Đăng nhập thành công trên AutomationExercise" finished-at="2025-12-07T00:25:33 GMT+07:00" duration-ms="14735" status="FAIL">
           <exception class="java.lang.AssertionError">
             <message>
               <![CDATA[Đăng nhập thất bại! expected [true] but found [false]]]>
@@ -54,113 +54,89 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- TC01_LoginSuccess -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@4b013c76]" started-at="2025-12-06T23:53:12 GMT+07:00" name="tearDown" finished-at="2025-12-06T23:53:12 GMT+07:00" duration-ms="157" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@cb0755b]" started-at="2025-12-07T00:25:33 GMT+07:00" name="tearDown" finished-at="2025-12-07T00:25:33 GMT+07:00" duration-ms="190" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- tests.LoginTest -->
-      <class name="tests.GeneralTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.GeneralTest@cecf639]" started-at="2025-12-06T23:54:59 GMT+07:00" name="setup" finished-at="2025-12-06T23:55:07 GMT+07:00" duration-ms="8468" status="PASS">
+      <class name="tests.ProductCartTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:25:33 GMT+07:00" name="setup" finished-at="2025-12-07T00:25:39 GMT+07:00" duration-ms="5838" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="TC08_ContactUs()[pri:0, instance:tests.GeneralTest@cecf639]" started-at="2025-12-06T23:55:07 GMT+07:00" name="TC08_ContactUs" description="TC08: Gửi liên hệ (Contact Us)" finished-at="2025-12-06T23:55:12 GMT+07:00" duration-ms="4692" status="PASS">
+        <test-method signature="TC16_VerifyProductsPage()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:25:39 GMT+07:00" name="TC16_VerifyProductsPage" description="TC16: Verify All Products page" finished-at="2025-12-07T00:25:44 GMT+07:00" duration-ms="4686" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- TC08_ContactUs -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.GeneralTest@cecf639]" started-at="2025-12-06T23:55:12 GMT+07:00" name="tearDown" finished-at="2025-12-06T23:55:12 GMT+07:00" duration-ms="192" status="PASS">
+        </test-method> <!-- TC16_VerifyProductsPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:25:44 GMT+07:00" name="tearDown" finished-at="2025-12-07T00:25:44 GMT+07:00" duration-ms="438" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.GeneralTest@cecf639]" started-at="2025-12-06T23:55:12 GMT+07:00" name="setup" finished-at="2025-12-06T23:55:18 GMT+07:00" duration-ms="5936" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:25:44 GMT+07:00" name="setup" finished-at="2025-12-07T00:25:50 GMT+07:00" duration-ms="6259" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="TC09_Subscription_HomePage()[pri:0, instance:tests.GeneralTest@cecf639]" started-at="2025-12-06T23:55:18 GMT+07:00" name="TC09_Subscription_HomePage" description="TC09: Đăng ký nhận tin (Subscription) tại Homepage" finished-at="2025-12-06T23:55:18 GMT+07:00" duration-ms="244" status="PASS">
+        <test-method signature="TC17_SearchProduct()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:25:50 GMT+07:00" name="TC17_SearchProduct" description="TC17: Search Product (Happy Path)" finished-at="2025-12-07T00:25:55 GMT+07:00" duration-ms="4982" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- TC09_Subscription_HomePage -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.GeneralTest@cecf639]" started-at="2025-12-06T23:55:18 GMT+07:00" name="tearDown" finished-at="2025-12-06T23:55:19 GMT+07:00" duration-ms="192" status="PASS">
+        </test-method> <!-- TC17_SearchProduct -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:25:55 GMT+07:00" name="tearDown" finished-at="2025-12-07T00:25:56 GMT+07:00" duration-ms="186" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.GeneralTest@cecf639]" started-at="2025-12-06T23:55:19 GMT+07:00" name="setup" finished-at="2025-12-06T23:55:29 GMT+07:00" duration-ms="9876" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:25:56 GMT+07:00" name="setup" finished-at="2025-12-07T00:26:01 GMT+07:00" duration-ms="5725" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="TC10_Subscription_CartPage()[pri:0, instance:tests.GeneralTest@cecf639]" started-at="2025-12-06T23:55:29 GMT+07:00" name="TC10_Subscription_CartPage" description="TC10: Đăng ký nhận tin (Subscription) tại Cart Page" finished-at="2025-12-06T23:55:30 GMT+07:00" duration-ms="1288" status="PASS">
+        <test-method signature="TC18_ViewProductDetails()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:26:01 GMT+07:00" name="TC18_ViewProductDetails" description="TC18: View Product Details" finished-at="2025-12-07T00:26:08 GMT+07:00" duration-ms="6646" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- TC10_Subscription_CartPage -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.GeneralTest@cecf639]" started-at="2025-12-06T23:55:30 GMT+07:00" name="tearDown" finished-at="2025-12-06T23:55:30 GMT+07:00" duration-ms="225" status="PASS">
+        </test-method> <!-- TC18_ViewProductDetails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:26:08 GMT+07:00" name="tearDown" finished-at="2025-12-07T00:26:08 GMT+07:00" duration-ms="222" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.GeneralTest@cecf639]" started-at="2025-12-06T23:55:30 GMT+07:00" name="setup" finished-at="2025-12-06T23:55:36 GMT+07:00" duration-ms="6057" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:26:08 GMT+07:00" name="setup" finished-at="2025-12-07T00:26:16 GMT+07:00" duration-ms="8158" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="TC11_VerifyTestCasesPage()[pri:0, instance:tests.GeneralTest@cecf639]" started-at="2025-12-06T23:55:36 GMT+07:00" name="TC11_VerifyTestCasesPage" description="TC11: Kiểm tra trang Test Cases" finished-at="2025-12-06T23:55:37 GMT+07:00" duration-ms="1135" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC11_VerifyTestCasesPage -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.GeneralTest@cecf639]" started-at="2025-12-06T23:55:37 GMT+07:00" name="tearDown" finished-at="2025-12-06T23:55:37 GMT+07:00" duration-ms="199" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.GeneralTest@cecf639]" started-at="2025-12-06T23:55:37 GMT+07:00" name="setup" finished-at="2025-12-06T23:55:48 GMT+07:00" duration-ms="10444" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC12_VerifyLogo()[pri:0, instance:tests.GeneralTest@cecf639]" started-at="2025-12-06T23:55:48 GMT+07:00" name="TC12_VerifyLogo" description="TC12: Kiểm tra Logo trang web" finished-at="2025-12-06T23:55:48 GMT+07:00" duration-ms="50" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC12_VerifyLogo -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.GeneralTest@cecf639]" started-at="2025-12-06T23:55:48 GMT+07:00" name="tearDown" finished-at="2025-12-06T23:55:48 GMT+07:00" duration-ms="206" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- tests.GeneralTest -->
-      <class name="tests.AuthTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.AuthTest@14028087]" started-at="2025-12-06T23:53:34 GMT+07:00" name="setup" finished-at="2025-12-06T23:53:40 GMT+07:00" duration-ms="5693" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC03_LoginFail_IncorrectEmail()[pri:0, instance:tests.AuthTest@14028087]" started-at="2025-12-06T23:53:40 GMT+07:00" name="TC03_LoginFail_IncorrectEmail" description="TC03: Login thất bại - Sai Email" finished-at="2025-12-06T23:53:54 GMT+07:00" duration-ms="14009" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC03_LoginFail_IncorrectEmail -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AuthTest@14028087]" started-at="2025-12-06T23:53:54 GMT+07:00" name="tearDown" finished-at="2025-12-06T23:53:54 GMT+07:00" duration-ms="323" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.AuthTest@14028087]" started-at="2025-12-06T23:53:54 GMT+07:00" name="setup" finished-at="2025-12-06T23:54:00 GMT+07:00" duration-ms="5592" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC04_LoginFail_IncorrectPassword()[pri:0, instance:tests.AuthTest@14028087]" started-at="2025-12-06T23:54:00 GMT+07:00" name="TC04_LoginFail_IncorrectPassword" description="TC04: Login thất bại - Sai Password" finished-at="2025-12-06T23:54:12 GMT+07:00" duration-ms="12812" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC04_LoginFail_IncorrectPassword -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AuthTest@14028087]" started-at="2025-12-06T23:54:12 GMT+07:00" name="tearDown" finished-at="2025-12-06T23:54:13 GMT+07:00" duration-ms="180" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.AuthTest@14028087]" started-at="2025-12-06T23:54:13 GMT+07:00" name="setup" finished-at="2025-12-06T23:54:18 GMT+07:00" duration-ms="5872" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="TC05_RegisterFail_ExistingEmail()[pri:0, instance:tests.AuthTest@14028087]" started-at="2025-12-06T23:54:18 GMT+07:00" name="TC05_RegisterFail_ExistingEmail" description="TC05: Đăng ký thất bại - Email đã tồn tại" finished-at="2025-12-06T23:54:22 GMT+07:00" duration-ms="3190" status="FAIL">
-          <exception class="java.lang.AssertionError">
+        <test-method signature="TC19_AddToCart_Home()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:26:16 GMT+07:00" name="TC19_AddToCart_Home" description="TC19: Add Product to Cart from Homepage" finished-at="2025-12-07T00:26:18 GMT+07:00" duration-ms="1461" status="FAIL">
+          <exception class="org.openqa.selenium.ElementClickInterceptedException">
             <message>
-              <![CDATA[Lẽ ra không được chuyển trang! expected [true] but found [false]]]>
+              <![CDATA[element click intercepted: Element <a data-product-id="1" class="btn btn-default add-to-cart">...</a> is not clickable at point (626, 662). Other element would receive the click: <iframe id="aswift_3" name="aswift_3" style="min-height: auto; max-height: none; min-width: auto; max-width: none; width: 1005px !important; height: 124px !important; display: block; margin: 0px auto;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" width="1005" height="124" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" allow="attribution-reporting; run-ad-auction" src="https://googleads.g.doubleclick.net/pagead/html/r20251203/r20190131/zrt_lookup_fy2021.html#RS-0-&amp;adk=1812271801&amp;client=ca-pub-1677597403311019&amp;fa=1&amp;ifi=4&amp;uci=a!4&amp;btvi=2" data-google-container-id="a!4" tabindex="0" title="Advertisement" aria-label="Advertisement" data-google-query-id="CIyIkuS-qZEDFUGt6QUdiSwv9A" data-load-complete="true"></iframe>
+  (Session info: chrome=142.0.7444.176)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [20464adb1f511fb37c755e2178a797f0, clickElement {id=f.8A1BC9F7AC91E5094318250B8509013E.d.5233D541AE55028CD72176DB77A93E3A.e.33}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\ynhat\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60133}, goog:processID: 18196, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60133/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (20464adb1f511fb37c755e2178a797f0)] -> xpath: (//a[contains(@class,'add-to-cart')])[1]]
+Session ID: 20464adb1f511fb37c755e2178a797f0]]>
             </message>
             <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: Lẽ ra không được chuyển trang! expected [true] but found [false]
-at org.testng.Assert.fail(Assert.java:111)
-at org.testng.Assert.failNotEquals(Assert.java:1578)
-at org.testng.Assert.assertTrue(Assert.java:57)
-at tests.AuthTest.TC05_RegisterFail_ExistingEmail(AuthTest.java:41)
+              <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <a data-product-id="1" class="btn btn-default add-to-cart">...</a> is not clickable at point (626, 662). Other element would receive the click: <iframe id="aswift_3" name="aswift_3" style="min-height: auto; max-height: none; min-width: auto; max-width: none; width: 1005px !important; height: 124px !important; display: block; margin: 0px auto;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" width="1005" height="124" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" allow="attribution-reporting; run-ad-auction" src="https://googleads.g.doubleclick.net/pagead/html/r20251203/r20190131/zrt_lookup_fy2021.html#RS-0-&amp;adk=1812271801&amp;client=ca-pub-1677597403311019&amp;fa=1&amp;ifi=4&amp;uci=a!4&amp;btvi=2" data-google-container-id="a!4" tabindex="0" title="Advertisement" aria-label="Advertisement" data-google-query-id="CIyIkuS-qZEDFUGt6QUdiSwv9A" data-load-complete="true"></iframe>
+  (Session info: chrome=142.0.7444.176)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [20464adb1f511fb37c755e2178a797f0, clickElement {id=f.8A1BC9F7AC91E5094318250B8509013E.d.5233D541AE55028CD72176DB77A93E3A.e.33}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\ynhat\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60133}, goog:processID: 18196, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60133/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (20464adb1f511fb37c755e2178a797f0)] -> xpath: (//a[contains(@class,'add-to-cart')])[1]]
+Session ID: 20464adb1f511fb37c755e2178a797f0
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at pages.CartPage.addFirstProductToCart(CartPage.java:35)
+at tests.ProductCartTest.TC19_AddToCart_Home(ProductCartTest.java:38)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
 at java.base/java.lang.reflect.Method.invoke(Method.java:565)
 at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
@@ -189,53 +165,277 @@ at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 ]]>
             </full-stacktrace>
-          </exception> <!-- java.lang.AssertionError -->
+          </exception> <!-- org.openqa.selenium.ElementClickInterceptedException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- TC05_RegisterFail_ExistingEmail -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AuthTest@14028087]" started-at="2025-12-06T23:54:22 GMT+07:00" name="tearDown" finished-at="2025-12-06T23:54:22 GMT+07:00" duration-ms="171" status="PASS">
+        </test-method> <!-- TC19_AddToCart_Home -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:26:18 GMT+07:00" name="tearDown" finished-at="2025-12-07T00:26:18 GMT+07:00" duration-ms="257" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.AuthTest@14028087]" started-at="2025-12-06T23:54:22 GMT+07:00" name="setup" finished-at="2025-12-06T23:54:27 GMT+07:00" duration-ms="5726" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:26:18 GMT+07:00" name="setup" finished-at="2025-12-07T00:26:24 GMT+07:00" duration-ms="6298" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="TC06_LoginFail_EmptyEmail()[pri:0, instance:tests.AuthTest@14028087]" started-at="2025-12-06T23:54:27 GMT+07:00" name="TC06_LoginFail_EmptyEmail" description="TC06: Login với Email để trống" finished-at="2025-12-06T23:54:39 GMT+07:00" duration-ms="11754" status="PASS">
+        <test-method signature="TC20_RemoveFromCart()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:26:24 GMT+07:00" name="TC20_RemoveFromCart" description="TC20: Remove Product from Cart" finished-at="2025-12-07T00:26:26 GMT+07:00" duration-ms="1406" status="FAIL">
+          <exception class="org.openqa.selenium.ElementClickInterceptedException">
+            <message>
+              <![CDATA[element click intercepted: Element <a data-product-id="1" class="btn btn-default add-to-cart">...</a> is not clickable at point (626, 662). Other element would receive the click: <a data-product-id="1" class="btn btn-default add-to-cart">...</a>
+  (Session info: chrome=142.0.7444.176)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [105d066e238d6347ec653a5750e7c5da, clickElement {id=f.5007F2BC92C0273BA829C3B44095E345.d.3D7574F26F8690BA4FD261B685C22069.e.30}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\ynhat\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60549}, goog:processID: 11940, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60549/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (105d066e238d6347ec653a5750e7c5da)] -> xpath: (//a[contains(@class,'add-to-cart')])[1]]
+Session ID: 105d066e238d6347ec653a5750e7c5da]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <a data-product-id="1" class="btn btn-default add-to-cart">...</a> is not clickable at point (626, 662). Other element would receive the click: <a data-product-id="1" class="btn btn-default add-to-cart">...</a>
+  (Session info: chrome=142.0.7444.176)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [105d066e238d6347ec653a5750e7c5da, clickElement {id=f.5007F2BC92C0273BA829C3B44095E345.d.3D7574F26F8690BA4FD261B685C22069.e.30}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\ynhat\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60549}, goog:processID: 11940, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60549/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (105d066e238d6347ec653a5750e7c5da)] -> xpath: (//a[contains(@class,'add-to-cart')])[1]]
+Session ID: 105d066e238d6347ec653a5750e7c5da
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at pages.CartPage.addFirstProductToCart(CartPage.java:35)
+at tests.ProductCartTest.TC20_RemoveFromCart(ProductCartTest.java:46)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.ElementClickInterceptedException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- TC06_LoginFail_EmptyEmail -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AuthTest@14028087]" started-at="2025-12-06T23:54:39 GMT+07:00" name="tearDown" finished-at="2025-12-06T23:54:39 GMT+07:00" duration-ms="216" status="PASS">
+        </test-method> <!-- TC20_RemoveFromCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:26:26 GMT+07:00" name="tearDown" finished-at="2025-12-07T00:26:26 GMT+07:00" duration-ms="208" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.AuthTest@14028087]" started-at="2025-12-06T23:54:39 GMT+07:00" name="setup" finished-at="2025-12-06T23:54:46 GMT+07:00" duration-ms="6390" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:26:26 GMT+07:00" name="setup" finished-at="2025-12-07T00:26:32 GMT+07:00" duration-ms="6423" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="TC07_LoginFail_EmptyPassword()[pri:0, instance:tests.AuthTest@14028087]" started-at="2025-12-06T23:54:46 GMT+07:00" name="TC07_LoginFail_EmptyPassword" description="TC07: Login với Password để trống" finished-at="2025-12-06T23:54:59 GMT+07:00" duration-ms="12806" status="PASS">
+        <test-method signature="TC21_WriteReview()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:26:32 GMT+07:00" name="TC21_WriteReview" description="TC21: Write Review Success" finished-at="2025-12-07T00:26:38 GMT+07:00" duration-ms="5230" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- TC07_LoginFail_EmptyPassword -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AuthTest@14028087]" started-at="2025-12-06T23:54:59 GMT+07:00" name="tearDown" finished-at="2025-12-06T23:54:59 GMT+07:00" duration-ms="260" status="PASS">
+        </test-method> <!-- TC21_WriteReview -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:26:38 GMT+07:00" name="tearDown" finished-at="2025-12-07T00:26:38 GMT+07:00" duration-ms="235" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-      </class> <!-- tests.AuthTest -->
-      <class name="tests.RegisterTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.RegisterTest@5386659f]" started-at="2025-12-06T23:53:12 GMT+07:00" name="setup" finished-at="2025-12-06T23:53:17 GMT+07:00" duration-ms="5282" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:26:38 GMT+07:00" name="setup" finished-at="2025-12-07T00:26:44 GMT+07:00" duration-ms="6175" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="TC02_RegisterAndLogin()[pri:0, instance:tests.RegisterTest@5386659f]" started-at="2025-12-06T23:53:17 GMT+07:00" name="TC02_RegisterAndLogin" description="TC02: Đăng ký tài khoản mới và Đăng nhập lại" finished-at="2025-12-06T23:53:34 GMT+07:00" duration-ms="16593" status="PASS">
+        <test-method signature="TC22_SearchEmpty()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:26:44 GMT+07:00" name="TC22_SearchEmpty" description="TC22: Search Product (Empty Keyword)" finished-at="2025-12-07T00:26:51 GMT+07:00" duration-ms="6929" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- TC02_RegisterAndLogin -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.RegisterTest@5386659f]" started-at="2025-12-06T23:53:34 GMT+07:00" name="tearDown" finished-at="2025-12-06T23:53:34 GMT+07:00" duration-ms="211" status="PASS">
+        </test-method> <!-- TC22_SearchEmpty -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:26:51 GMT+07:00" name="tearDown" finished-at="2025-12-07T00:26:51 GMT+07:00" duration-ms="214" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-      </class> <!-- tests.RegisterTest -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:26:51 GMT+07:00" name="setup" finished-at="2025-12-07T00:26:58 GMT+07:00" duration-ms="6369" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="TC23_CartMenu()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:26:58 GMT+07:00" name="TC23_CartMenu" description="TC23: Verify Cart Menu Clickable" finished-at="2025-12-07T00:26:59 GMT+07:00" duration-ms="1216" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC23_CartMenu -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:26:59 GMT+07:00" name="tearDown" finished-at="2025-12-07T00:26:59 GMT+07:00" duration-ms="219" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:26:59 GMT+07:00" name="setup" finished-at="2025-12-07T00:27:05 GMT+07:00" duration-ms="6378" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="TC24_CategoryTitle()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:27:05 GMT+07:00" name="TC24_CategoryTitle" description="TC24: Verify Category Title" finished-at="2025-12-07T00:27:06 GMT+07:00" duration-ms="151" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC24_CategoryTitle -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:27:06 GMT+07:00" name="tearDown" finished-at="2025-12-07T00:27:06 GMT+07:00" duration-ms="202" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:27:06 GMT+07:00" name="setup" finished-at="2025-12-07T00:27:13 GMT+07:00" duration-ms="6765" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="TC25_BrandsTitle()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:27:13 GMT+07:00" name="TC25_BrandsTitle" description="TC25: Verify Brands Title" finished-at="2025-12-07T00:27:13 GMT+07:00" duration-ms="126" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC25_BrandsTitle -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:27:13 GMT+07:00" name="tearDown" finished-at="2025-12-07T00:27:13 GMT+07:00" duration-ms="198" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:27:13 GMT+07:00" name="setup" finished-at="2025-12-07T00:27:20 GMT+07:00" duration-ms="7038" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="TC26_ScrollUp()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:27:20 GMT+07:00" name="TC26_ScrollUp" description="TC26: Verify Scroll Up Button" finished-at="2025-12-07T00:27:20 GMT+07:00" duration-ms="148" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC26_ScrollUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:27:20 GMT+07:00" name="tearDown" finished-at="2025-12-07T00:27:20 GMT+07:00" duration-ms="175" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:27:20 GMT+07:00" name="setup" finished-at="2025-12-07T00:27:26 GMT+07:00" duration-ms="5927" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="TC27_FooterWidget()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:27:26 GMT+07:00" name="TC27_FooterWidget" description="TC27: Verify Footer Widget" finished-at="2025-12-07T00:27:26 GMT+07:00" duration-ms="187" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC27_FooterWidget -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:27:26 GMT+07:00" name="tearDown" finished-at="2025-12-07T00:27:27 GMT+07:00" duration-ms="255" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:27:27 GMT+07:00" name="setup" finished-at="2025-12-07T00:27:34 GMT+07:00" duration-ms="7773" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="TC28_ReviewFail_NoName()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:27:34 GMT+07:00" name="TC28_ReviewFail_NoName" description="TC28: Review Fail (Missing Name)" finished-at="2025-12-07T00:27:52 GMT+07:00" duration-ms="17159" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC28_ReviewFail_NoName -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:27:52 GMT+07:00" name="tearDown" finished-at="2025-12-07T00:27:52 GMT+07:00" duration-ms="232" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:27:52 GMT+07:00" name="setup" finished-at="2025-12-07T00:28:00 GMT+07:00" duration-ms="7748" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="TC29_ReviewFail_NoEmail()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:28:00 GMT+07:00" name="TC29_ReviewFail_NoEmail" description="TC29: Review Fail (Missing Email)" finished-at="2025-12-07T00:28:14 GMT+07:00" duration-ms="14507" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC29_ReviewFail_NoEmail -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:28:14 GMT+07:00" name="tearDown" finished-at="2025-12-07T00:28:16 GMT+07:00" duration-ms="1810" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:28:16 GMT+07:00" name="setup" finished-at="2025-12-07T00:28:22 GMT+07:00" duration-ms="6363" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="TC30_AddContinue()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:28:22 GMT+07:00" name="TC30_AddContinue" description="TC30: Add to cart and Continue Shopping" finished-at="2025-12-07T00:28:24 GMT+07:00" duration-ms="1744" status="FAIL">
+          <exception class="org.openqa.selenium.ElementClickInterceptedException">
+            <message>
+              <![CDATA[element click intercepted: Element <a data-product-id="1" class="btn btn-default add-to-cart">...</a> is not clickable at point (626, 662). Other element would receive the click: <iframe id="aswift_8" name="aswift_8" style="min-height: auto; max-height: none; min-width: auto; max-width: none; width: 1005px !important; height: 124px !important; display: block; margin: 0px auto;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" width="1005" height="124" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" allow="attribution-reporting; run-ad-auction" src="https://googleads.g.doubleclick.net/pagead/html/r20251203/r20190131/zrt_lookup_fy2021.html#RS-0-&amp;adk=1812271801&amp;client=ca-pub-1677597403311019&amp;fa=1&amp;ifi=9&amp;uci=a!9&amp;btvi=4" data-google-container-id="a!9" tabindex="0" title="Advertisement" aria-label="Advertisement" data-google-query-id="CMiSjKG_qZEDFaugrAId7aI7fw"></iframe>
+  (Session info: chrome=142.0.7444.176)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [55cf6fdd4a10ad33fc1400f16109f7f5, clickElement {id=f.91133DDE58E13CBB3056072EFAF6F93C.d.992A25F468B690076E2015C3299C2B1F.e.28}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\ynhat\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65270}, goog:processID: 21404, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65270/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (55cf6fdd4a10ad33fc1400f16109f7f5)] -> xpath: (//a[contains(@class,'add-to-cart')])[1]]
+Session ID: 55cf6fdd4a10ad33fc1400f16109f7f5]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <a data-product-id="1" class="btn btn-default add-to-cart">...</a> is not clickable at point (626, 662). Other element would receive the click: <iframe id="aswift_8" name="aswift_8" style="min-height: auto; max-height: none; min-width: auto; max-width: none; width: 1005px !important; height: 124px !important; display: block; margin: 0px auto;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" width="1005" height="124" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" allow="attribution-reporting; run-ad-auction" src="https://googleads.g.doubleclick.net/pagead/html/r20251203/r20190131/zrt_lookup_fy2021.html#RS-0-&amp;adk=1812271801&amp;client=ca-pub-1677597403311019&amp;fa=1&amp;ifi=9&amp;uci=a!9&amp;btvi=4" data-google-container-id="a!9" tabindex="0" title="Advertisement" aria-label="Advertisement" data-google-query-id="CMiSjKG_qZEDFaugrAId7aI7fw"></iframe>
+  (Session info: chrome=142.0.7444.176)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [55cf6fdd4a10ad33fc1400f16109f7f5, clickElement {id=f.91133DDE58E13CBB3056072EFAF6F93C.d.992A25F468B690076E2015C3299C2B1F.e.28}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\ynhat\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65270}, goog:processID: 21404, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65270/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (55cf6fdd4a10ad33fc1400f16109f7f5)] -> xpath: (//a[contains(@class,'add-to-cart')])[1]]
+Session ID: 55cf6fdd4a10ad33fc1400f16109f7f5
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at pages.CartPage.addFirstProductToCart(CartPage.java:35)
+at tests.ProductCartTest.TC30_AddContinue(ProductCartTest.java:127)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.ElementClickInterceptedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC30_AddContinue -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ProductCartTest@cecf639]" started-at="2025-12-07T00:28:24 GMT+07:00" name="tearDown" finished-at="2025-12-07T00:28:24 GMT+07:00" duration-ms="302" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.ProductCartTest -->
     </test> <!-- Full Regression Test -->
   </suite> <!-- DemoBlaze Test Suite -->
 </testng-results>

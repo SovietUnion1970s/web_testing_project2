@@ -8,9 +8,12 @@
     <test name="Full Regression Test">
         <classes>
          <class name="tests.LoginTest"/>
-<class name="tests.RegisterTest"/>
-<class name="tests.AuthTest"/>
-<class name="tests.GeneralTest"/>
+    <class name="tests.RegisterTest"/>
+    <class name="tests.AuthTest"/>
+    <class name="tests.GeneralTest"/>
+    <class name="tests.ProductCartTest"/>
+    <class name="tests.CartManagementTest"/>
+    <class name="tests.FinalTest"/>
         </classes>
     </test>
 </suite>
